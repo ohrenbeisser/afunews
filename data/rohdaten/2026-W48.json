@@ -1,0 +1,959 @@
+{
+ "kw": "2026-W48",
+ "zeitraum": {
+  "von": "2026-11-23",
+  "bis": "2026-11-29"
+ },
+ "abgerufen": "2026-11-29T08:48:18Z",
+ "hinweis": "Rohdaten für den Wochen-Agenten. Datum aus 'meta' ist verlässlich, aus 'text' eine Schätzung. Der Agent löscht die Datei nach dem Erstellen der Wochendatei.",
+ "bekannte_links_uebersprungen": 126,
+ "quellen": [
+  {
+   "id": "darc",
+   "name": "DARC Nachrichten",
+   "sprache": "de",
+   "rubriken": [
+    "verband",
+    "regulatorik",
+    "dx",
+    "contest",
+    "ausbreitung",
+    "technik"
+   ],
+   "kern": true,
+   "nur_hinweis": false,
+   "status": "ok",
+   "anzahl": 16,
+   "hinweise": [
+    "https://www.darc.de/nachrichten/meldungen/archiv-liste/archi: 20 Kandidaten, 2 davon schon bekannt"
+   ],
+   "eintraege": [
+    {
+     "titel": "LinHT: IP-Datenübertragung über Amateurfunk mit Linux-Handfunkgerät getestet",
+     "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/linht-ip-datenuebertragung-ueber-amateurfunk-mit-linux-handfunkgeraet-getestet/",
+     "datum": "2026-11-28",
+     "datum_herkunft": "meta",
+     "auszug": "DARC Archiv-Details Archiv Detailansicht Archiv Detailansicht LinHT: IP-Datenübertragung über Amateurfunk mit Linux-Handfunkgerät getestet 28.11.2026 Erstellt von HF-Referat / Tom Kamp, DF5JL Im Umfeld des digitalen Sprachfunkstandards M17 macht das Open-Source-Projekt „LinHT“ weiterhin auf sich aufmerksam. Das Linux-basierte SDR-Handfunkgerät dient aktuell als Plattform für Experimente zur paketorientierten Datenübertragung im Amateurfunkdienst. Im Mittelpunkt steht dabei das neu entwickelte Protokoll „FART“ (Fast Amateur Radio Transport), das eine effiziente Übertragung von TCP/IP-Daten …"
+    },
+    {
+     "titel": "SOLAR-1 liefert wertvolle Daten für Funkamateure",
+     "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/solar-1-liefert-wertvolle-daten-fuer-funkamateure/",
+     "datum": "2026-11-28",
+     "datum_herkunft": "meta",
+     "auszug": "DARC Archiv-Details Archiv Detailansicht Archiv Detailansicht SOLAR-1 liefert wertvolle Daten für Funkamateure 28.11.2026 Erstellt von HF-Referat / Tom Kamp, DF5JL Mit SOLAR-1 (Space Weather Observations at L1 to Advance Readiness) verfügt die NOAA erstmals über einen Satelliten, der ausschließlich für die operative Beobachtung des Weltraumwetters entwickelt wurde. Seit seiner Indienststellung vor beinahe sechs Monaten liefert die Raumsonde rund um die Uhr Daten über Sonnenwind, Magnetfelder und koronale Massenauswürfe und verbessert damit die Vorhersage solarer Ereignisse erheblich. ▶️ Der …"
+    },
+    {
+     "titel": "Gute DX-Chancen trotz leicht wechselhafter Bedingungen",
+     "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/gute-dx-chancen-trotz-leicht-wechselhafter-bedingungen/",
+     "datum": "2026-11-28",
+     "datum_herkunft": "meta",
+     "auszug": "DARC Archiv-Details Archiv Detailansicht Archiv Detailansicht Gute DX-Chancen trotz leicht wechselhafter Bedingungen 28.11.2026 Erstellt von HF-Referat Die Kurzwellenbänder präsentieren sich überwiegend offen, größere geomagnetische Störungen sind nicht in Sicht. Besonders auf 15, 20, 40 und 80 Meter dürfen Funkamateure auch in den kommenden Tagen auf attraktive DX-Verbindungen hoffen. ▶️ Die vergangenen Tage brachten überwiegend brauchbare bis gute Kurzwellenbedingungen. Die Sonnenaktivität blieb auf moderatem Niveau und wurde von mehreren kleineren C-Flares geprägt. Ein …"
+    },
+    {
+     "titel": "FunkWX am Wochenende",
+     "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/funkwx-am-wochenende-17/",
+     "datum": "2026-11-28",
+     "datum_herkunft": "meta",
+     "auszug": "DARC Kurz nach Mitternacht UTC erreichten die geomagnetischen Bedingungen die Stufe \"aktiv\" (Kp 4), deutlich später als erwartet. Es machte sich gleich in einer leicht abgesenkten MUF bemerkbar. Die bange Frage lautet: Wird sich das nun fortsetzen? Vereinzelt können zwar noch aktive bis stürmische Phasen auftauchen, es wird jedoch überwiegend eine zunächst unbeständige, später auch ruhige Geomagnetik erwartet. Auf der Sonnenscheibe sind drei Regionen zu erkennen, ... ▶️ ... allesamt kleine und magnetisch einfache bipolare Gruppen. Die Sonnenaktivität dürfte im Laufe des Wochenendes aber leicht zunehmen, da Ex-AR4566 über dem nordöstlichen Rand auftauchen wird. Diese Fleckenregion verursachte bei der letzten Rotation M-Flares, daher ist mit einem Anstieg der Flareaktivität zu rechnen (aktuell noch M01% X01%). Zurück X"
+    },
+    {
+     "titel": "Nettes GUI, schönes Spielzeug - https://skywavehf.com",
+     "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/nettes-gui-schoenes-spielzeug-httpsskywavehfcom/",
+     "datum": "2026-11-27",
+     "datum_herkunft": "meta",
+     "auszug": "DARC Archiv-Details Archiv Detailansicht Archiv Detailansicht Nettes GUI, schönes Spielzeug - https://skywavehf.com 27.11.2026 Skywave HF ist ein webbasiertes Kurzwellen-Portal, mit dem sich direkt im Browser weltweit verfügbare KiwiSDR-Empfänger nutzen lassen, ohne eigene Empfangshardware zu besitzen. Die wichtigsten Funktionen: ▶️ Live-Empfang von 0 bis 30 MHz über hunderte öffentlich zugängliche KiwiSDR-Stationen weltweit. Skywave wählt auf Wunsch automatisch den günstigsten Empfänger mit dem besten Signal-Rausch-Verhältnis aus. Interaktive Weltkarte, die verfügbare Empfänger, deren …"
+    },
+    {
+     "titel": "Neue OV-Info Nr. 7/26 erschienen",
+     "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/neue-ov-info-nr-726-erschienen/",
+     "datum": "2026-11-27",
+     "datum_herkunft": "meta",
+     "auszug": "DARC Archiv-Details Archiv Detailansicht Archiv Detailansicht Neue OV-Info Nr. 7/26 erschienen 27.11.2026 Erstellt von Redaktion Die neue Ausgabe der OV-Info mit wichtigen Informationen für die Mitglieder wurde an die Vorsitzenden und Kassierer aller DARC-Ortsverbände versandt. Themen dieser Ausgabe sind unter anderem die Mitgliedschaft Pro, der DARC-Jahreskalender für die Ortsverbände und die Vorbereitungen für den Tag des Ehrenamtes. Interessierte Mitglieder können die aktuelle OV-Info sowie frühere Ausgaben im geschützten Bereich im Internet unter …"
+    },
+    {
+     "titel": "Sicherheitsvorfall im Ticketshop der Messe Friedrichshafen",
+     "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/sicherheitsvorfall-im-ticketshop-der-messe-friedrichshafen/",
+     "datum": "2026-11-27",
+     "datum_herkunft": "meta",
+     "auszug": "DARC Archiv-Details Archiv Detailansicht Archiv Detailansicht Sicherheitsvorfall im Ticketshop der Messe Friedrichshafen 27.11.2026 Erstellt von Redaktion Wie der DARC erfuhr, gab es beim technischen Dienstleister für den Online-Shop der Messe Friedrichshafen einen Sicherheitsvorfall. Dabei wurden auch Daten von Kundenkonten, inkl. Benutzernamen und Kennwörtern, entwendet. Da die Messe Friedrichshafen der Ausrichter der jährlichen HAM RADIO ist, besteht auch die Möglichkeit, dass Mitglieder des DARC mit ihrer DARC-Adresse betroffen sind. Sofern Sie einen Account im Ticketshop haben, ändern …"
+    },
+    {
+     "titel": "Deutschland-Rundspruch 47/2026, 48. KW",
+     "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/deutschland-rundspruch-472026-48-kw/",
+     "datum": "2026-11-26",
+     "datum_herkunft": "meta",
+     "auszug": "DARC Archiv-Details Archiv Detailansicht Archiv Detailansicht Deutschland-Rundspruch 47/2026, 48. KW 26.11.2026 Erstellt von Redaktion DARC e.V., Lindenallee 4, 34225 Baunatal, Telefon 0561 949880 Deutschland-Rundspruch 47/2026, 48. KW Redaktionsschluss: Mittwoch 10 Uhr, freigegeben für Rundspruchsendungen ab Donnerstag, den 26. November 2026, 17:30 UTC. Die aktuelle Audiofassung gibt es auch als RSS-Feed unter https://www.nord-ostsee-rundspruch.de/category/deutschland-rundspruch und als mp3 unter https://www.darc.de/uploads/media/dlrs.mp3. Die aktuelle PDF-Datei finden Sie im eingeloggten Zustand unter https://www.darc.de/nachrichten/deutschland-rundspruch/#c35494. (An die Rundspruchsprecher: Internet-Linkverweise nicht vorlesen, z.B. [X]; lediglich für die Schriftfassung werden diese am Ende des Rundspruches aufgelistet.) Hallo liebe SWLs, YLs und OMs, Sie hören den Deutschland-Rundspruch Nummer 47 des Deutschen Amateur-Radio-Clubs für die 48. Kalenderwoche 2026. Diesmal haben wir Meldungen zu folgenden Themen: Tagesschau-Bericht zum Satelliten-Ausfall: Notfunkreferat bringt Funkamateure ins Gespräch Distriktsvorstand Köln-Aachen (G) neu aufgestellt DARC-Mitgliedschaft Pro: Anstecknadel nur auf Anfrage HamSCI veranstaltet im Dezember eine Meteor-Scatter-QSO-Party US-Amateurfunkprüfung beim 40. Chaos Communication Congress in Hamburg Aktuelle Conteste und Was gibt es Neues vom Funkwetter? Hier die Meldungen: Tagesschau-Bericht zum Satelliten-Ausfall: Notfunkreferat bringt Funkamateure ins Gespräch Die ARD-Nachrichtensendung \"Tagesschau\" berichtete am 23. November, dass Deutschland auf einen großflächigen Satelliten-Ausfall nicht vorbereitet sei. Nach Recherchen von WDR, NDR und Süddeutscher Zeitung gibt es dafür keinen Krisenplan. Betroffen wären unter anderem Navigation, Stromnetze und Mobilfunk. Das DARC-Referat für Not- und Katastrophenfunk hat den Bericht zum Anlass genommen, unter anderem mit einer Pressemeldung noch einmal deutlich auf die Kompetenzen der Funkamateure in diesem Bereich hinzuweisen. Wenn über fehlende Vorsorge für den Ausfall von Kommunikationsnetzen gesprochen wird, müssen Funkamateure in diesem Gespräch mit am Tisch sitzen: Das Thema gehört zum Kern des Vereins: Die Unterstützung der Behörden beim Aufbau von Nachrichtenverbindungen in Not- und Katastrophenfällen ist seit Jahrzehnten Satzungszweck des DARC. Berichte wie der der Tagesschau sind eine gute Gelegenheit, dies auch außerhalb des Amateurfunks bekannt zu machen. Die Pressemeldung wird über die Pressestelle des DARC verbreitet. Das Referat bleibt an dem Thema dran. Ortsverbände, die in den nächsten Tagen von Lokalpresse oder Gemeinde auf das Thema angesprochen werden, können sich bei Fragen gerne per E-Mail an das Referat wenden [1]. Distriktsvorstand Köln-Aachen (G) neu aufgestellt Bei der jüngsten DARC-Mitgliederversammlung am 14. November in Baunatal war Georg Westbeld, DL3YAT, in den Vorstand des Vereins gewählt worden. Nun hat der Distrikt G, in dem er den Vorsitz innehatte, der neuen Situation Rechnung getragen: Ab sofort übernimmt der bisherige stellvertretende Distriktsvorsitzende Ben Joerdens, DO1BEN, kommissarisch die Leitung des Distrikts. Dr. Kai Hübener, DL3HAH, bleibt weiterhin als stellvertretender Distriktsvorsitzender im Amt und unterstützt ihn bis zu den Neuwahlen im Frühjahr 2027. DARC-Mitgliedschaft Pro: Anstecknadel nur auf Anfrage Der DARC-Vorstand hat das aktuelle Anschreiben an die Mitglieder der \"Mitgliedschaft Pro\" versendet. Darin werden die Mitglieder darüber informiert, dass die Pro-Nadel künftig nur noch auf ausdrücklichen Wunsch verschickt wird. Wer die Nadel erhalten möchte, muss bis spätestens 2. Dezember 2026 im Mitgliederbereich auf der DARC-Webseite [2] das entsprechende Häkchen bei \"Ich möchte die Nadel der Mitgliedschaft Pro erhalten\" setzen und die Auswahl speichern. Mit dem Verzicht auf einen automatischen Versand sollen die verfügbaren Mittel möglichst vollständig den Förderprojekten der Mitgliedschaft Pro zugutekommen. Das Anschreiben informiert ferner über die Verwendung der Mittel aus der Mitgliedschaft Pro 2026. Damit soll der Aufbau von Schul- und Hochschulstationen gefördert werden. HamSCI veranstaltet im Dezember eine Meteor-Scatter-QSO-Party HamSCI veranstaltet vom 13. bis 15. Dezember während des Geminiden-Meteorschauers eine Meteor-Scatter-QSO-Party [3]. Funkamateure sind eingeladen, auf den Bändern 6 und 10 m im digitalen Modus MSK144 teilzunehmen. HamSCI bietet eine Anleitung [4] sowie Betriebsrichtlinien [5] für Funkamateure, die noch keine Erfahrung mit der Meteor-Scatter-Technik haben. Sie können zuhören, QSO führen und auch Mitschnitte ihrer Decodierungen sammeln und hochladen. So tragen Sie zur Meteoritenforschung bei, während HamSCI sich bemüht, die Geheimnisse der Meteor-Scatter-Ausbreitung zu lüften. HamSCI ist eine Abkürzung für Ham Radio Science Citizen Investigation [6]. Es handelt sich um eine weltweite, offene Interessengruppe von Funkamateuren, Wissenschaftlern, Forschern, Ingenieuren, Elektronikern und anderen Praktikern, die sich um die Verknüpfung von Theorie und Praxis zu vielen Fragestellungen im Kontext des Amateurfunks bemühen. Jeder kann mitmachen und das auf verschiedene Weise, von der Teilnahme an theoretischen Diskussionsrunden bis hin zu praktischen Bauprojekten. Der Forschungs- und Entwicklungsstand ist öffentlich. US-Amateurfunkprüfung beim 40. Chaos Communication Congress in Hamburg Zum 40. Chaos Communication Congress (40C3), dem jährlichen Treffen des Chaos Computer Club, findet eine Vor-Ort-Prüfung für die US-Amateurfunkprüfung statt, und zwar am Sonntag, den 27. Dezember um 19 Uhr in den Räumen des Attraktor e.V. Hamburg-Altona. Voraussetzung ist eine FRN der amerikanischen Fernmeldebehörde FCC, die man leicht online bekommen kann, eine US-Adresse für den Empfang von Briefen sowie 15 US-Dollar für die Prüfungsteilnahme sowie ein Fotoausweis-Dokument - Reisepass oder Personalausweis. Auch sogenannte Walk-ins sind für eine spontane Teilnahme ohne Voranmeldung gestattet, aber die Organisatoren bitten um eine Vorab-Registrierung. Weitere Informationen zur Prüfung sowie ein Pre-Registration-Formular, damit alle Unterlagen schon vorausgefüllt zur Prüfung vorliegen, findet man in deutscher und englischer Sprache auf der Webseite der ARRL VE Group DL Nord [7]. Hier findet man auch alle weiteren Informationen rund um das Thema US-Amateurfunklizenz. Das teilte uns Peter, DL9DAK/N9DAK, von der ARRL Group DL Nord mit. Aktuelle Conteste 28. bis 29. November: CW WW DX Contest 4. bis 6. Dezember: ARRL 160 m Contest 5. bis 6. Dezember: FT-Challenge 6. Dezember: Brandenburg-Berlin Contest 8. Dezember: DARC CW-Ausbildungscontest Die Ausschreibungen finden Sie auf der Webseite des Contest-Referates [dx] sowie mittels der Contest-Termintabelle in der CQ DL 11/26 auf S. 68 und 12/26 auf S. 62. Der Funkwetterbericht vom 25. November, erstellt von Tom Kamp, DF5JL Zunächst der Rückblick vom 18. bis 25. November: Das Weltraumwetter präsentierte sich in der vergangenen Woche überwiegend ruhig. Lediglich um den 19. November kam es vorübergehend zu leicht erhöhter geomagnetischer Aktivität. Der planetare K-Index erreichte zeitweise die Schwelle eines G1-Sturms, begleitet von einzelnen kleineren Störungen infolge schwacher M- und C-Flares. Danach beruhigten sich die Bedingungen rasch wieder. Derzeit zeigt die sichtbare Sonnenscheibe nur wenige und magnetisch wenig komplexe Fleckengruppen. Die Röntgenstrahlung verharrt im niedrigen B-Bereich, nennenswerte Flares sind daher vorerst nicht zu erwarten. Am späten Dienstagabend lag der solare 10,7-cm-Flux bereits unter 90 Einheiten, die Sonnenfleckenzahl bei 23. Der Kp-Wert bewegte sich meist zwischen 1 und 2. Für den Amateurfunk bedeutet dies weiterhin günstige Bedingungen auf den unteren Kurzwellenbändern. Vor allem 80, 40 und 30 m bieten häufig stabile Ausbreitungswege. Die oberen Bänder 15, 12 und 10 m öffnen dagegen nur zeitweise, mit den besten Chancen auf südlichen und transäquatorialen Funkstrecken. Vorhersage bis zum 2. Dezember Die Prognosen gehen zunächst von einer weiterhin geringen Sonnen- und Flareaktivität aus. Auch der solare Flux dürfte vorübergehend weiter zurückgehen und könnte stellenweise auf etwa 80 Einheiten sinken. Zum Wochenbeginn wird allerdings wieder ein deutlicher Anstieg auf über 100 Einheiten erwartet, sobald neue Sonnenfleckenregionen wirksam werden. Ab dem 27. November könnte zudem ein großes transäquatoriales koronales Loch Einfluss auf das Erdmagnetfeld nehmen. Die entsprechenden schnellen Sonnenwindströme lassen zum Wochenende hin aktive bis leicht stürmische geomagnetische Bedingungen erwarten. Insgesamt bleiben die Aussichten für den Amateurfunk jedoch positiv. Die besten DX-Möglichkeiten bieten weiterhin die Nacht- und Morgenstunden auf den klassischen unteren Kurzwellenbändern. Das waren die Meldungen des DARC-Deutschland-Rundspruchs. Die Redaktion hatte Stefan Hüpper, DH5FFL, vom Amateurfunkmagazin CQ DL. Meldungen für den Rundspruch - mit bundesweiter Relevanz - schicken Sie bitte per Post oder Fax an die Redaktion CQ DL sowie per E-Mail ausschließlich an redaktion@darc.de. Diesen Rundspruch gibt es auch als PDF- und MP3-Datei auf der DARC-Webseite, in Packet Radio unter der Rubrik DARC sowie per E-Mail-Abonnement. Über die DARC-Webseite [mail] können Sie sich dazu jederzeit an- und abmelden. Bitte bewahren Sie hierfür Ihr Passwort stets griffbereit auf! Vielen Dank fürs Zuhören und AWDH bis zur nächsten Woche! --- Verzeichnis der Internetadressen (Rundspruchsprecher: Bitte nicht vorlesen!): [1] notfunk@darc.de [2] https://mein.darc.de [3] https://www.hamsci.org/msqp [4] https://www.hamsci.org/msqp-how [5] https://www.hamsci.org/msqp-rules [6] https://hamsci.org/ [7] https://www.ham-exam.org [dx] https://www.darc.de/der-club/referate/conteste/ [mail] Wenn Sie in Zukunft den Deutschland-Rundspruch nicht mehr von uns erhalten möchten, dann können Sie diesen jederzeit abmelden unter: https://lists.darc.de/mailman/listinfo/rundspruch Zurück Dateien Deutschland-Rundspruch 47/2026, 48. KW, mp3-Datei 5 MB Deutschland-Rundspruch 47/2026, 48. KW, PDF-Datei 119 KB X"
+    },
+    {
+     "titel": "SRF-Radiosender kehren auf UKW zurück",
+     "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/srf-radiosender-kehren-auf-ukw-zurueck/",
+     "datum": "2026-11-25",
+     "datum_herkunft": "meta",
+     "auszug": "DARC Archiv-Details Archiv Detailansicht Archiv Detailansicht SRF-Radiosender kehren auf UKW zurück 25.11.2026 Erstellt von Redaktion Die Schweiz war eines der ersten Länder weltweit, das den analogen UKW-Rundfunk abschaltete und auf ausschließliche Verbreitung des Hörfunks per DAB+ setzte. Hierzu wurden am 31. Dezember 2024 alle FM-UKW-Sender aus der Luft genommen Dies hatte offenbar zu derart großen Problemen geführt, dass die schweizerische Rundfunkgesellschaft SRG nun wieder auf die Ultrakurzwelle zurückkehrt. Es wurde damit begonnen, wieder UKW-Sender aufzuschalten. Geplant ist, dass …"
+    },
+    {
+     "titel": "Anstecknadel nur auf Anfrage",
+     "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/anstecknadel-nur-auf-anfrage/",
+     "datum": "2026-11-25",
+     "datum_herkunft": "meta",
+     "auszug": "DARC Der DARC-Vorstand hat das aktuelle Anschreiben an die Mitglieder der „Mitgliedschaft Pro“ versendet. Darin werden die Mitglieder darüber informiert, dass die Pro-Nadel künftig nur noch auf ausdrücklichen Wunsch verschickt wird. Wer die Nadel erhalten möchte, muss bis spätestens 2. Dezember 2026 im Mitgliederbereich auf der DARC-Webseite (https://mein.darc.de) das entsprechende Häkchen bei „Ich möchte die Nadel der Mitgliedschaft Pro erhalten“ setzen und die Auswahl speichern. Mit dem Verzicht auf einen automatischen Versand sollen die verfügbaren Mittel möglichst vollständig den …"
+    },
+    {
+     "titel": "Korrekter Link zum Beitrag über 3D-Druck",
+     "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/korrekter-link-zum-beitrag-ueber-3d-druck/",
+     "datum": "2026-11-24",
+     "datum_herkunft": "meta",
+     "auszug": "DARC Archiv-Details Archiv Detailansicht Archiv Detailansicht Korrekter Link zum Beitrag über 3D-Druck 24.11.2026 Erstellt von Redaktion Durch Übertragungsprobleme hat sich ein Fehler beim Link im CQ DL-Artikel „Was druckt man mit welchem Filament“ in CQ DL 12/26, S. 40ff. zu der Datei mit den weiteren Informationen ergeben. Der richtige Link lautet: www.darc.de/fileadmin/filemounts/referate/intruder-monitoring/PDFs/3d-druck_linkliste.pdf . (Tnx Info DL9NDW) Zurück X"
+    },
+    {
+     "titel": "Tagesschau-Bericht zum Satelliten-Ausfall: Notfunkreferat bringt Funkamateure ins Gespräch",
+     "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/tagesschau-bericht-zum-satelliten-ausfall-notfunkreferat-bringt-funkamateure-ins-gespraech/",
+     "datum": "2026-11-23",
+     "datum_herkunft": "meta",
+     "auszug": "DARC Archiv-Details Archiv Detailansicht Archiv Detailansicht Tagesschau-Bericht zum Satelliten-Ausfall: Notfunkreferat bringt Funkamateure ins Gespräch 23.11.2026 Erstellt von Pressestelle Die ARD‑Nachrichtensendung „Tagesschau“ berichtete am 23. November, dass Deutschland auf einen großflächigen Satelliten-Ausfall nicht vorbereitet sei. Nach Recherchen von WDR, NDR und Süddeutscher Zeitung gibt es dafür keinen Krisenplan. Betroffen wären unter anderem Navigation, Stromnetze und Mobilfunk. Das DARC-Referat für Not- und Katastrophenfunk hat den Bericht zum Anlass genommen, unter anderem mit …"
+    },
+    {
+     "titel": "Distriktsvorstand G neu aufgestellt",
+     "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/distriktsvorstand-g-neu-aufgestellt/",
+     "datum": "2026-11-23",
+     "datum_herkunft": "meta",
+     "auszug": "DARC Archiv-Details Archiv Detailansicht Archiv Detailansicht Distriktsvorstand G neu aufgestellt 23.11.2026 Erstellt von Pressestelle Bei der jüngsten DARC-Mitgliederversammlung am 14. November in Baunatal war Georg Westbeld, DL3YAT, in den Vorstand des Vereins gewählt worden, nun hat der Distrikt G, in dem er den Vorsitz innehatte, der neuen Situation Rechnung getragen: Ab sofort übernimmt der bisherige stellvertretende Distriktsvorsitzende Ben Joerdens, DO1BEN, kommissarisch die Leitung des Distrikts. Dr. Kai Hübener, DL3HAH, bleibt weiterhin als stellvertretender Distriktsvorsitzender im …"
+    },
+    {
+     "titel": "Der Logupload zum WAE-RTTY Contest 2026 ist beendet",
+     "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/der-logupload-zum-wae-rtty-contest-2026-ist-beendet/",
+     "datum": "2026-11-23",
+     "datum_herkunft": "meta",
+     "auszug": "DARC Archiv-Details Archiv Detailansicht Archiv Detailansicht Der Logupload zum WAE-RTTY Contest 2026 ist beendet 23.11.2026 Erstellt von Redaktion Zahlreiche Funkamateure aus aller Welt belebten am zweiten Novemberwochenende die Kurzwellenbänder in der Betriebsart RTTY. Nach Ende des Uploads sind beim DARC-Contestreferat 1414 Logs aus 93 Ländern eingegangen. Sie dokumentieren 371 682 QSOs. Zudem wurden 214 374 QTCs ausgetauscht. Aus DL sind bislang 330 Logs eingetroffen. Die meisten DL-Logs kamen aus dem Distrikt C (41 Logs), gefolgt von Distrikt N (27 Logs) und Distrikt F (26 Logs). Das …"
+    },
+    {
+     "titel": "Online-Vortrag „BEMFV für Newcomer“ am 25. November",
+     "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/online-vortrag-bemfv-fuer-newcomer-am-25-november/",
+     "datum": "2026-11-23",
+     "datum_herkunft": "meta",
+     "auszug": "DARC Archiv-Details Archiv Detailansicht Archiv Detailansicht Online-Vortrag „BEMFV für Newcomer“ am 25. November 23.11.2026 Erstellt von Redaktion Am 25. November findet um 19 Uhr auf dem Treff.DARC der Online-Vortrag „BEMFV für Newcomer“ statt. Zum Inhalt: Grundlagen, Begriffe und Vorgehensweisen führen insbesondere für Newcomer im Amateurfunk und für Neueinsteiger in diesem Bereich vermehrt zu Fragen. Wie erstelle ich eine Anzeige, was sollte ich wissen und was dabei beachten, sind nur ein paar Aspekte aus diesem für Funkamateure wichtigen Bereich. Manfred, DL4VAI, beantwortet dazu an …"
+    },
+    {
+     "titel": "Aktuelle Conteste KW 48/2026",
+     "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/aktuelle-conteste-kw-482026-1/",
+     "datum": "2026-11-23",
+     "datum_herkunft": "meta",
+     "auszug": "DARC Erstellt von Referat Conteste / DF4ZL Conteste in der Kalenderwoche 48/2026 - 23.11.26 bis 29.11.26 ► Mo 23.11.26Di 24.11.26Mi 25.11.26Do 26.11.26Fr 27.11.26Sa 28.11.26So 29.11.26 [CW] [160-10m] 18:00 - 22:00 SP Activity [CW/SSB/FM] [µW] 20:00 - 21:30 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx Zurück X"
+    }
+   ]
+  },
+  {
+   "id": "darc-s",
+   "name": "DARC Distrikt Sachsen",
+   "sprache": "de",
+   "rubriken": [
+    "regional",
+    "veranstaltung"
+   ],
+   "kern": true,
+   "nur_hinweis": false,
+   "status": "ok",
+   "anzahl": 6,
+   "hinweise": [
+    "Übersicht gelesen (99 Links), aber kein Link passt zu link_muster; Beispiele: https://www.darc.de/sie-sind-nicht-angemeldet/?redirect_url=%2Fder-club%2Fdistrikte%2Fs%2Faktuell%2F, https://www.darc.de/home, https://www.darc.de/der-club/, https://www.darc.de/der-club/distrikte/, https://www.darc.de/der-club/vo-ar/, https://www.darc.de/der-club/vo-ar/datenschutz/, https://www.darc.de/der-club/vo-ar/ar/, https://www.darc.de/der-club/vo-ar/vorstand/, https://www.darc.de/der-club/referate/, https://www.darc.de/der-club/referate/hf/, https://www.darc.de/der-club/referate/iaru/, https://www.darc.de/der-club/referate/intruder-monitoring/",
+    "https://www.darc.de/der-club/distrikte/s/: 10 Kandidaten, 4 davon schon bekannt"
+   ],
+   "eintraege": [
+    {
+     "titel": "Erfolgreiche Prüfungen",
+     "url": "https://www.darc.de/der-club/distrikte/s/aktuell/detailansicht/news/erfolgreiche-pruefungen/",
+     "datum": "2026-11-25",
+     "datum_herkunft": "meta",
+     "auszug": "DARC Erstellt von Bertram Frei, DM1BF Seit Januar 2026 führte der OV S54 Chemnitz-Süd einen Ausbildungslehrgang zum Erwerb der Amateurfunklizenz im wöchentlichen Turnus durch. Die Hauptausbilder Carsten, DG0JCG, Jens, DB5JH, und Mario, DM5AHA, scheuten keine Mühen, die doch so vielfältigen Lehrinhalte praxisnah und verständlich zu vermitteln. Am 18.11.2026 war es dann so weit. Für 13 Teilnehmer des Lehrgangs schlug bei der Bundenetzagentur in Erfurt die „Stunde der Wahrheit“. Mit vier Klasse E- und neun Klasse A- Lizenzen konnten alle Teilnehmer unseres Lehrgangs im ersten Versuch die Prüfung bestehen. Die Prüfer konnten feststellen, dass unsere Gruppe überdurchschnittlich gute Ergebnisse aufwies. Deshalb sei an dieser Stelle allen beteiligten Ausbildern des OV S54 nochmals ganz herzlich …"
+    },
+    {
+     "titel": "Großer Erfolg beim Scheibenbergtreffen am 17.10.26",
+     "url": "https://www.darc.de/der-club/distrikte/s/aktuell/detailansicht/news/grosser-erfolg-beim-scheibenbergtreffen-am-171026/",
+     "datum": "2026-10-19",
+     "datum_herkunft": "meta",
+     "auszug": "DARC Detailansicht Zurück zur Distrikt-Seite Nachrichten Detailansicht Großer Erfolg beim Scheibenbergtreffen am 17.10.26 19.10.2026 Erstellt von Felix Am Samstag dem 17.10.26 trafen sich 74 OMs und YLs aus 4 verschiedenen Distrikten im Berggasthof Scheibenberg. Das Treffen war als Ausweichlösung geplant worden, da das „Treffen Amateurfunk Erzgebirge“ (TAE) sonst in diesem Jahr hätte ausfallen müssen. Ob es bei dieser einmaligen Aktion bleibt oder nicht – der volle Saal hat gezeigt, wie groß das Interesse war. Das Programm konnte sich sehen lassen: 8 Referenten hielten interessante Vorträge zu verschiedenen Amateurthemen. Neben dem Fachlichen blieb natürlich auch reichlich Zeit für Gespräche, Fachsimpeleien und das Wiedersehen bekannter Gesichter. Ein tolles Ergebnis gab es auch beim …"
+    },
+    {
+     "titel": "Distrikt Sachsen auf der AREB 2026",
+     "url": "https://www.darc.de/der-club/distrikte/s/aktuell/detailansicht/news/distrikt-sachsen-auf-der-areb-2026/",
+     "datum": "2026-10-11",
+     "datum_herkunft": "meta",
+     "auszug": "DARC Detailansicht Zurück zur Distrikt-Seite Nachrichten Detailansicht Distrikt Sachsen auf der AREB 2026 11.10.2026 Erstellt von Wolf-Eckart Grüning, DL6JZ Die Amateurfunk-, Rundfunk- und Elektronikbörse AREB in Dresden hat sich in den mehr als 20 Jahren ihres Bestehens zu einer festen Institution entwickelt. Es überwiegt der Flohmarktcharakter, zunehmend kommen auch kommerzielle Aussteller wie Funktechnik-Dathe und Bonito Hamradio. Auch viele Funkamateure aus dem Dresdner Raum sowie von weiter her nutzen dieses Event als Treffpunkt zum Erfahrungs- und Meinungsaustausch. Nach Jahren der Abstinenz fasste unser Distriktsvorstand den Beschluss, mit einem kleinen Stand den DARC zu präsentieren. Motto: \"Der Distrikt Sachsen zum Anfassen\". Die Resonanz war ausgesprochen positiv. In den sechs …"
+    },
+    {
+     "titel": "S44 auf der \"Blaulichtmeile\"",
+     "url": "https://www.darc.de/der-club/distrikte/s/aktuell/detailansicht/news/s44-auf-der-blaulichtmeile/",
+     "datum": "2026-10-11",
+     "datum_herkunft": "meta",
+     "auszug": "DARC Am 19. September feierte die Freiwillige Feuerwehr Hainichen ihr 160 jähriges Bestehen unter anderem mit einer großen Blaulichtmeile. Unter allerlei roten, weißen, blauen und grünen Fahrzeugen waren auch wir vom DARC OV Mittweida mit Stand vertreten. Es waren unsere Stationen für Kurzwelle, UKW und auch eine Station für Betrieb über QO-100 zu sehen. Als zentrales Thema bot sich hier natürlich der Not- und Katastrophenfunk an. Daher haben wir die Möglichkeit genutzt und unser MeshCOM Projekt vorgestellt, dass aktuell in Hainichen in Pilotphase durch die OMs Thomas DB6KT, Matthias DD6MS und Karsten DL1RUN aufgebaut wurde. Der von DB6KT ausgestellte, völlig autark versorgte Repeater stand symbolisch für die im Hainichener Stadtgebiet verteilten Stationen, die nicht nur die Stadt …"
+    },
+    {
+     "titel": "Der zweite Lauf zum Sachsenpokal",
+     "url": "https://www.darc.de/der-club/distrikte/s/aktuell/detailansicht/news/der-zweite-lauf-zum-sachsenpokal/",
+     "datum": "2026-10-07",
+     "datum_herkunft": "meta",
+     "auszug": "DARC Detailansicht Zurück zur Distrikt-Seite Nachrichten Detailansicht Der zweite Lauf zum Sachsenpokal 07.10.2026 Erstellt von Anja Am 3. Oktober fand in der Dresdner Heide der zweite Lauf zum Sachsenpokal im Amateurfunkpeilen statt. Es nahmen insgesamt 39 Wettkämpfer aus den Distrikten D, L, S, Y und Z sowie aus OK teil. Bei bestem Spätsommerwetter waren je vier bis fünf Sender vormittags auf UKW und nachmittags auf Kurzwelle zu suchen. Im relativ flachen Gelände waren dabei je nach Altersklasse Laufstrecken von 4,1 bis 5,2 km Luftlinie zu absolvieren. Alle Informationen hier Anja Hilbert, DGØYS Zurück X"
+    },
+    {
+     "titel": "Jährlicher Familien Fieldday des OV S44 Mittweida",
+     "url": "https://www.darc.de/der-club/distrikte/s/aktuell/detailansicht/news/jaehrlicher-familien-fieldday-des-ov-s44-mittweida/",
+     "datum": "2026-05-22",
+     "datum_herkunft": "meta",
+     "auszug": "DARC Detailansicht Zurück zur Distrikt-Seite Nachrichten Detailansicht Jährlicher Familien Fieldday des OV S44 Mittweida 22.05.2026 Am Wochenende um den 6. Juni 2026 begeht der OV S44 Mittweida seinen jährlichen Familien Fieldday. Veranstaltungsort ist das Gelände des Schützenvereins in Seifersbach (50.970410, 13.045299) Folgendes wird es zu sehen geben: Vorführung Lichtfunk Vorstellung Wavelog LoRa Experimente Natürlich wird die ganze Zeit Funkbetrieb auf KW und UKW möglich sein. Außerdem steht bei Bedarf ein Funkmessplatz zur Verfügung. Interessierte Gäste sind gern wilkommen. Robert Klemm, DO6BRT OVV S44 Mittweida Zurück X"
+    }
+   ]
+  },
+  {
+   "id": "funkamateur",
+   "name": "Funkamateur Nachrichten",
+   "sprache": "de",
+   "rubriken": [
+    "technik",
+    "verband",
+    "dx",
+    "satellit",
+    "veranstaltung"
+   ],
+   "kern": true,
+   "nur_hinweis": false,
+   "status": "ok",
+   "anzahl": 4,
+   "hinweise": [
+    "https://www.funkamateur.de/nachrichtenarchiv.html?month={JJJ: 27 Kandidaten, 13 davon schon bekannt"
+   ],
+   "eintraege": [
+    {
+     "titel": "„Gruß an Bord“ auch 2026 auf Kurzwelle",
+     "url": "https://www.funkamateur.de/nachrichtendetails/items/GaB2026.html",
+     "datum": "2026-11-28",
+     "datum_herkunft": "liste",
+     "auszug": "2026-11-28 Sender auf mehreren Kontinenten Am 24. Dezember 2026 sendet NDR Info Radio wieder Grüße an Seeleute in aller Welt. Damit alle Besatzungen an Bord, ob auf den Meeren oder in den Häfen, die Traditionssendung „Gruß an Bord“ empfangen können, hat der Norddeutsche Rundfunk Übertragungszeit bei Kurzwellensendern auf mehreren Kontinenten gemietet. In der Zeit von 1800 bis 2100 Uhr UTC (19 bis 22 Uhr MEZ) wird „Gruß an Bord“ am 24. Dezember auf diesen Kurzwellen ausgestrahlt: 15770 kHz für Atlantik - Nordwest 13830 kHz für Atlantik - Süd 6040 kHz für Atlantik- Nordost 9490 kHz für Indischer Ozean 11650 kHz für Atlantik /Indischer Ozean /(Südafrika) 6080 kHz für Europa Erfahrungsgemäß sind die Ausstrahlungen für außereuropäische Zielgebiete ebenfalls in Europa aufzunehmen. Darüber hinaus läuft die Sendung über UKW und Digitalradio (DAB+, Satellit, Internet). NDR Info via DL1AX Red. FA/joi Zurück © 2026 Box 73 Amateurfunkservice GmbH"
+    },
+    {
+     "titel": "Antimatter Award 2026",
+     "url": "https://www.funkamateur.de/nachrichtendetails/items/antimatter-award-2026.html",
+     "datum": "2026-11-27",
+     "datum_herkunft": "liste",
+     "auszug": "ARRL Handbook 2025 (Softcover) 101. Edition FA-VA6 Vektorieller Antennenanalysator Der CERN Amateur Radio Club F6KAR der Europäischen Organisation für Kernforschung veranstaltet vom Freitag, dem 4. Dezember, 1200 UTC, bis Sonntag, den 13. Dezember, 2359 UTC, eine Amateurfunkaktivität, um die Antimaterieforschung weltweit zu feiern. Aus diesem Anlass werden Sonderstationen und die Joker-Station F6KAR aktiv sein. Auf der offiziellen Website des Klubs und auf QRZ.com sollen zum gegebenen Zeitpunkt Sonderrufzeichen und Sendezeiten zu finden sein. Teilnehmen können weltweit alle Funkamateure und SWLs. Gefunkt wird auf allen Amateurfunkbändern in den Sendearten CW, SSB und FT8. Das Diplomprogramm wird über hamaward.cloud abgewickelt, deshalb müssen keine Logs übertragen werden. Bestätigungen und Diplomvergabe erfolgen ebenfalls über diese Plattform. Dort und auf der Klub-Website sind weitere Informationen zur Punktevergabe und den Diplomanforderungen verfügbar. Red. FA/-hb Zurück © 2026 Box …"
+    },
+    {
+     "titel": "ARISS-Funkkontakt am 27. 11. 2026 ab 1423 UTC",
+     "url": "https://www.funkamateur.de/nachrichtendetails/items/ariss_27november2026.html",
+     "datum": "2026-11-26",
+     "datum_herkunft": "liste",
+     "auszug": "2026-11-26 Der Astronaut Joshua Kutryk wird an Bord der ISS die Amateurfunkstation mit dem Rufzeichen OR4ISS bedienen und die Amateurfunk-Bodenstation mit dem Rufzeichen F8KLY in Frankreich anrufen. Dieser Amateurfunkkontakt ist für Freitag, den 27. November 2026, ab 1423 UTC geplant. Es handelt sich um einen Live-ARISS-Funkkontakt von der öffentlichen Berufsschule \"François Cevert\" in Ecully, Frankreich. Sie können Astronaut Joshua Kutryk an Bord der ISS live auf 145,800 MHz (±3 kHz Dopplerverschiebung) hören. Die Teams im Weltraum und am Boden werden versuchen, während dieses Kontakts den HamTV-Sender zu nutzen. Die HamTV-DATV-Frequenz beträgt 2395 MHz. Der HamTV-Downlink wird gestreamt. Die voraussichtliche Kommunikationssprache bei diesem Amateurfunkkontakt ist Französisch. Fragen (sofern es die Dauer des Funkkontakts zulässt): Welche Art von Experimenten wird derzeit in der Raumstation durchgeführt? Wie kommt ihr mit euren Kollegen zurecht? Welche Ausbildung habt ihr absolviert, …"
+    },
+    {
+     "titel": "Ein Blick vom und in den Fernsehturm Colonius",
+     "url": "https://www.funkamateur.de/nachrichtendetails/items/ein-blick-vom-und-in-den-fernsehturm-colonius.html",
+     "datum": "2026-11-26",
+     "datum_herkunft": "liste",
+     "auszug": "2026-11-26 Der 1981 eröffnete, 65 Etagen hohe Kölner Fernsehturm Colonius ist mit 266 m der höchste Fernmeldeturm in NRW. Seit Juni 2022 steht er unter Denkmalschutz. Von ihm werden nicht nur diverse Funkdienste sowie Radio und Fernsehen ausgestrahlt, sondern in ihm wurden auch Fernsehfilme gedreht: Zuletzt ein 2025er-Tatort mit Klaus J. Behrendt und Dietmar Bär, in dem es um die einst legendären Techno-Parties im Colonius ging. Die Parties wurden 1994 abgesetzt, weil die Tanzenden den Turm so sehr ins Schwanken brachten, dass zwar nicht die Rundfunk- und Fernsehsendungen, wohl aber die Richtfunkübertragungen vom Colonius Aussetzer bekamen. Heute wären sie und auch der frühere Restaurantbetrieb aufgrund der Sicherheitsbestimmungen ohne Umbauten nicht mehr denkbar. Diese würden 50 Mio. € kosten und Mitte der 2030er-Jahre abgeschlossen sein, wie die Lokalzeit Köln berichtet. Doch auch ein weiterer Fernsehbeitrag von Westart wurde im Colonius gedreht, in dem es auch um die …"
+    }
+   ]
+  },
+  {
+   "id": "dx-world",
+   "name": "DX-World",
+   "sprache": "en",
+   "rubriken": [
+    "dx"
+   ],
+   "kern": true,
+   "nur_hinweis": false,
+   "status": "ok",
+   "anzahl": 18,
+   "hinweise": [
+    "https://www.dx-world.net/feed/: 20 Einträge im Feed, 20 im Zeitraum"
+   ],
+   "eintraege": [
+    {
+     "titel": "VP2V/WE9G – British Virgin Islands",
+     "url": "https://www.dx-world.net/vp2v-we9g-british-virgin-islands/",
+     "datum": "2026-11-28",
+     "datum_herkunft": "feed",
+     "auszug": "[UPCOMING] – Rikk, WE9G will again be active from Tortola, B.V.I as VP2V/WE9G during November 29 to December 7, 2026. QRV as SO3R covering 160-6m. QSL direct to home call; QSOs will be uploaded to Club Log, QRZ Logbook and LoTW. – Rikk was previously active from B.V.I in June 2024. The post VP2V/WE9G – British Virgin Islands first appeared on DX-World ."
+    },
+    {
+     "titel": "TO9W – Saint Martin",
+     "url": "https://www.dx-world.net/to9w-st-martin/",
+     "datum": "2026-11-28",
+     "datum_herkunft": "feed",
+     "auszug": "[INFO @ 1600Z] – I am seeing RBN spots for TO9W in the CQWW CW contest. Please note that we do not arrive at the QTH until early evening on 28 November. I am on an airplane to our destination as I write this, so TO9W is not currently on the air. We expect to […] The post TO9W – Saint Martin first appeared on DX-World ."
+    },
+    {
+     "titel": "9G5NH – Ghana",
+     "url": "https://www.dx-world.net/9g5nh-ghana/",
+     "datum": "2026-11-28",
+     "datum_herkunft": "feed",
+     "auszug": "Nick, G3RWF will be active from Ghana during the CQWW CW contest (Nov 28-29) as 9G5NH. QRV as SBLP (either 15 or 20m). Possibly some activity before / after the contest. QSL via LoTW. The post 9G5NH – Ghana first appeared on DX-World ."
+    },
+    {
+     "titel": "A35TV – Tonga",
+     "url": "https://www.dx-world.net/a35tv-tonga/",
+     "datum": "2026-11-28",
+     "datum_herkunft": "feed",
+     "auszug": "[QRV / PICS / INFO] – by John, VK3YP. We have arrived safely in Tonga and have a 40M vertical up – operating by the ocean. We will also soon be on 30m as well. Tomorrow we will be working on our 20m to 10m Hexbeam and other antennas. [OCTOBER 27] – Tommy, VK2IR updates […] The post A35TV – Tonga first appeared on DX-World ."
+    },
+    {
+     "titel": "D44MM – Cape Verde",
+     "url": "https://www.dx-world.net/d44mm-cape-verde/",
+     "datum": "2026-11-27",
+     "datum_herkunft": "feed",
+     "auszug": "Pasi, OH1MM is currently QRV from Sal Island, Cape Verde as D44MM. He is there until December 1st. QRV holiday-style; portable set-up (10w and wires). He plans to activate some WWFF, POTA and SOTA references. Possibly some activity in CQWW CW contest. QSL via LoTW. The post D44MM – Cape Verde first appeared on DX-World ."
+    },
+    {
+     "titel": "E51WL – Penrhyn Atoll, North Cooks",
+     "url": "https://www.dx-world.net/e51wl-north-cooks/",
+     "datum": "2026-11-27",
+     "datum_herkunft": "feed",
+     "auszug": "[NEWS] – Warwick, E51WL recently updated his QRZ.com page with some recent info. The “Airmail problem” has been partially resolved to the rest of the world except North America. It’s due to additional Tariffs placed on our postal system to deliver mail to the USA, and they are not accepting the additional cost. So I’ll […] The post E51WL – Penrhyn Atoll, North Cooks first appeared on DX-World ."
+    },
+    {
+     "titel": "CQWW CW Contest 2026",
+     "url": "https://www.dx-world.net/cqww-cw-contest/",
+     "datum": "2026-11-27",
+     "datum_herkunft": "feed",
+     "auszug": "This weekend sees one of the biggest DX contests of the year – CQWW CW. Even if you’re not a contester, there’s usually something “juicy” to work on the bands. Remember: CQWW creates its own propagation! If participating let ADXO know. Alternatively, keep an eye on that list nearer the time to see which DX […] The post CQWW CW Contest 2026 first appeared on DX-World ."
+    },
+    {
+     "titel": "ZC4MK – Cyprus SBA",
+     "url": "https://www.dx-world.net/zc4mk-cyprus-sba/",
+     "datum": "2026-11-26",
+     "datum_herkunft": "feed",
+     "auszug": "[UPDATE] – by Adrian G0KOM / ZC4MK. The start to ZC4MK was delayed due to issues with the generator. I had to “rob” bits from an older generator to get the other one running but managed it. 4 days left including the CQWW CW at the weekend – due to only being able to operate […] The post ZC4MK – Cyprus SBA first appeared on DX-World ."
+    },
+    {
+     "titel": "7Q7EC – Malawi",
+     "url": "https://www.dx-world.net/7q7ec-malawi/",
+     "datum": "2026-11-26",
+     "datum_herkunft": "feed",
+     "auszug": "Emmanual Chunga, 7Q7EC will be QRV on 10 and 15 meter SSB starting November 26, 2026. Please support the growth of amateur radio in Malawi and neighboring countries by making a small donation to the Jeffrey Dahn Memorial Foundation at https://dahnfoundation.org – INFO provided by Don, K6ZO. The post 7Q7EC – Malawi first appeared on DX-World ."
+    },
+    {
+     "titel": "HB0DX – Liechtenstein",
+     "url": "https://www.dx-world.net/hb0dx-liechtenstein/",
+     "datum": "2026-11-26",
+     "datum_herkunft": "feed",
+     "auszug": "[INFO] – Team consisting of DD1MAT, DK6WL, DL2JRM, S50X, S53Z and S57WX will participate in the CQWW CW contest as HB0DX. Some ops will also be QRV prior to the contest as HB0/homecall. QSL via LoTW. – info & soundbite from 2023 listed below. [JANUARY 27, 2023] – Team consisting DL1MGB, DL2JRM, DL3DXX and DL7CX […] The post HB0DX – Liechtenstein first appeared on DX-World ."
+    },
+    {
+     "titel": "KH8A – American Samoa",
+     "url": "https://www.dx-world.net/kh8a-american-samoa/",
+     "datum": "2026-11-26",
+     "datum_herkunft": "feed",
+     "auszug": "[QSL PREVIEW/ INFO] – KH8A is history. Over 64,000 QSOs isn’t too bad, but we’re not entirely satisfied. Our campsite was well-suited for a larger group. However, it was far from the beach, and even the nearest mountains seemed far enough away to us. The available space for the five antenna masts allowed only small […] The post KH8A – American Samoa first appeared on DX-World ."
+    },
+    {
+     "titel": "DX-WORLD Weekly Bulletin",
+     "url": "https://www.dx-world.net/dx-world-weekly-bulletin-195/",
+     "datum": "2026-11-26",
+     "datum_herkunft": "feed",
+     "auszug": "[#690] The latest FREE NON-SUBSCRIPTION DX-World Weekly Bulletin written by Bjorn ON9CFG is available to download. Click below to get the newest edition which this week runs to 20 pages. Previous bulletins can all be found here. Please contact Bjorn with any updates or errors. DOWNLOAD THE LATEST BULLETIN ﻿﻿ The post DX-WORLD Weekly Bulletin first appeared on DX-World ."
+    },
+    {
+     "titel": "VP8TAB – Falkland Islands",
+     "url": "https://www.dx-world.net/vp8tab-falkland-islands/",
+     "datum": "2026-11-26",
+     "datum_herkunft": "feed",
+     "auszug": "Dylan, MM7DST is currently active from RAF Mount Pleasant on the Falkland Islands as VP8TAB. Activity so far has been on 40m FT8, however main operating modes will be SSB @ 100W and FT8 @ 25W – he may experiment with other digital modes when time allows. He’s running a Yaesu FT-710 into a dipole, […] The post VP8TAB – Falkland Islands first appeared on DX-World ."
+    },
+    {
+     "titel": "XM9M – 125th Anniversary of Marconi’s First Transatlantic Radio Communication",
+     "url": "https://www.dx-world.net/xm9m-125th-anniversary-of-marconis-first-transatlantic-radio-communication/",
+     "datum": "2026-11-25",
+     "datum_herkunft": "feed",
+     "auszug": "On December 12, 1901, Guglielmo Marconi and George Kemp listened at Signal Hill in St. John’s, Newfoundland, for a signal from Poldhu in Cornwall, England. What they reported hearing was just three dots: the letter S in Morse code. Exactly 125 years later, we’ll be on the air as XM9M to honour that first transatlantic […] The post XM9M – 125th Anniversary of Marconi’s First Transatlantic Radio Communication first appeared on DX-World ."
+    },
+    {
+     "titel": "S79/OL1T – Seychelles",
+     "url": "https://www.dx-world.net/s79-ol1t-seychelles/",
+     "datum": "2026-11-25",
+     "datum_herkunft": "feed",
+     "auszug": "[INFO] by David, OK6DJ. Small group of HAM radio friends – David OK6DJ, Ruda OK2ZA and Pavel OK1GK, with our families, will be on the Seychelles at the turn of the year. We hold with our hands the licence S79/OL1T and will be QRV on all amateur bands from 160m till 10m, excl 60m (prohibited). […] The post S79/OL1T – Seychelles first appeared on DX-World ."
+    },
+    {
+     "titel": "7Q2TB – Malawi",
+     "url": "https://www.dx-world.net/7q2tb-malawi/",
+     "datum": "2026-11-25",
+     "datum_herkunft": "feed",
+     "auszug": "Thocco Banda (pictured) is an 18 year old student who will soon be studying at Livingstonia University, Malawi. She will be QRV as 7Q2TB starting November 25, 2026. Look for her on 15 and 10 meter SSB and FT8. She is learning CW. Visit https://dahnfoundation.org/#donate to find out how to support the growth of amateur […] The post 7Q2TB – Malawi first appeared on DX-World ."
+    },
+    {
+     "titel": "FR/G3TXF – Réunion Island",
+     "url": "https://www.dx-world.net/fr-g3txf-reunion-island/",
+     "datum": "2026-11-25",
+     "datum_herkunft": "feed",
+     "auszug": "[INFO /PICS] by Nigel, G3TXF. The antenna is a simple vertical with two elevated radials. The antenna is configured separately for 20m, 17m and 15m. The vertical section and the horizontal radials need to be changed for each QSY. No instant band-changes here! There is a 500m (1,600ft) drop down to the sea towards the […] The post FR/G3TXF – Réunion Island first appeared on DX-World ."
+    },
+    {
+     "titel": "DXpedition Timeline – DECEMBER",
+     "url": "https://www.dx-world.net/dxpedition-timeline-december-2026/",
+     "datum": "2026-11-25",
+     "datum_herkunft": "feed",
+     "auszug": "The Featured DXpedition Timeline is now updated and available for December- right side top. Note: XR0Z has tentative dates. Click to enlarge. Note: The timeline will be updated regularly throughout the month. The post DXpedition Timeline – DECEMBER first appeared on DX-World ."
+    }
+   ]
+  },
+  {
+   "id": "ng3k",
+   "name": "NG3K Announced DX Operations",
+   "sprache": "en",
+   "rubriken": [
+    "dx"
+   ],
+   "kern": true,
+   "nur_hinweis": false,
+   "status": "ok",
+   "anzahl": 34,
+   "hinweise": [
+    "http://www.ng3k.com/adxo.xml: 51 Einträge im Feed, 51 im Zeitraum"
+   ],
+   "eintraege": [
+    {
+     "titel": "Mali: Oct 22-Dec 2, 2026 -- TZ4AM -- QSL via: LoTW",
+     "url": "https://www.qrz.com/db/TZ4AM",
+     "datum": null,
+     "datum_herkunft": "feed",
+     "auszug": "Oct 22-Dec 2, 2026 -- Mali -- TZ4AM -- QSL: LoTW -- Source: 425DXN (Oct 9, 2026) -- By KX4R; 80-6m; CW SSB; QSL via KX4R direct; perhaps KX4R last trip to Mali"
+    },
+    {
+     "titel": "Madagascar: Oct 25-Dec 20, 2026 -- 5R8IC -- QSL via: LoTW",
+     "url": "https://www.qrz.com/db/5R8IC",
+     "datum": null,
+     "datum_herkunft": "feed",
+     "auszug": "Oct 25-Dec 20, 2026 -- Madagascar -- 5R8IC -- QSL: LoTW -- Source: TDDX (Oct 30, 2026) -- By F6ICX fm Ste Marie I (IOTA AF-090); HF; mainly CW, some FT8 (f/h) SSB; planned FT8 QRGs: 7056, 10131, 14090, 18095, 21090, 24911 28090"
+    },
+    {
+     "titel": "Br Virgin Is: Oct 27-Nov 29, 2026 -- VP2V -- QSL via: LoTW",
+     "url": "https://www.qrz.com/db/NY9K",
+     "datum": null,
+     "datum_herkunft": "feed",
+     "auszug": "Oct 27-Nov 29, 2026 -- Br Virgin Is -- VP2V -- QSL: LoTW -- Source: OPDX (Oct 29, 2026) -- By NY9K as VP2V/NY9K fm Virgin Gorda and Tortola; 40-10m; FT8; POTA VG-0016; some operations have been maritime mobile"
+    },
+    {
+     "titel": "Uganda: Nov 8-Dec 29, 2026 -- 5X7W -- QSL via: LoTW",
+     "url": "https://www.qrz.com/db/5X7W",
+     "datum": null,
+     "datum_herkunft": "feed",
+     "auszug": "Nov 8-Dec 29, 2026 -- Uganda -- 5X7W -- QSL: LoTW -- Source: TDDX (Oct 26, 2026) -- By SM0HPL; also using 5X1Q when running QRP; 80-10m; slow CW FT8 FT4; QRV for CQWW DX CW; QSL via M0OXO or Club Log OQRS"
+    },
+    {
+     "titel": "Christmas I: Nov 16-Dec 4, 2026 -- VK9XY -- QSL via: M0OXO",
+     "url": "https://vk9xy2026.com/",
+     "datum": null,
+     "datum_herkunft": "feed",
+     "auszug": "Nov 16-Dec 4, 2026 -- Christmas I -- VK9XY -- QSL: M0OXO -- Source: MM0NDX (Jul 20, 2026) -- By 8 young ops, including KN4DLY KN2P VK4OTZ; 160-6m; CW SSB FT8 FT4; see Web for full QSL details; QRV for CQWW DX CW"
+    },
+    {
+     "titel": "Mauritius: Nov 20-Dec 3, 2026 -- 3B8 -- QSL via: LoTW",
+     "url": "https://www.qrz.com/db/E70A",
+     "datum": null,
+     "datum_herkunft": "feed",
+     "auszug": "Nov 20-Dec 3, 2026 -- Mauritius -- 3B8 -- QSL: LoTW -- Source: OPDX (Oct 22, 2026) -- By 3B8/E70A; HF; QSL via E70A (B/d)"
+    },
+    {
+     "titel": "Cambodia: Nov 21-Dec 31, 2026 -- XU7O -- QSL via: DL4WK",
+     "url": "https://www.qrz.com/db/XU7O",
+     "datum": null,
+     "datum_herkunft": "feed",
+     "auszug": "Nov 21-Dec 31, 2026 -- Cambodia -- XU7O -- QSL: DL4WK -- Source: TDDX (Nov 23, 2026) -- By DL7BO; HF, incl 60m; FT8; sporadic operation over next 3 months"
+    },
+    {
+     "titel": "Rodrigues I: Nov 22-Dec 2, 2026 -- 3B9 -- QSL via: LoTW",
+     "url": "https://www.qrz.com/db/3B9KW",
+     "datum": null,
+     "datum_herkunft": "feed",
+     "auszug": "Nov 22-Dec 2, 2026 -- Rodrigues I -- 3B9 -- QSL: LoTW -- Source: OPDX (Sep 23, 2026) -- By M0CFW as 3B9/M0CFW; 160-6m; CW SSB + digital; QRV for CQWW DX CW using 3B9KW"
+    },
+    {
+     "titel": "Honduras: Nov 23-30, 2026 -- HR5 -- QSL via: LoTW",
+     "url": "https://www.qrz.com/db/F2JD",
+     "datum": null,
+     "datum_herkunft": "feed",
+     "auszug": "Nov 23-30, 2026 -- Honduras -- HR5 -- QSL: LoTW -- Source: TDDX (Sep 24, 2026) -- By F2JD as HR5/F2JD; HF; all modes; QSL via F6AJA; QRV through Mar 15, 2027"
+    },
+    {
+     "titel": "Honduras: Nov 25-Dec 5, 2026 -- HR9 -- QSL via: LoTW",
+     "url": "https://www.qrz.com/db/K6VHF/HR9",
+     "datum": null,
+     "datum_herkunft": "feed",
+     "auszug": "Nov 25-Dec 5, 2026 -- Honduras -- HR9 -- QSL: LoTW -- Source: TDDX (Oct 1, 2026) -- By K6VHF as K6VHF/HR9 fm Roatan I (IOTA NA-057); 160-6m; all modes; 100w; hexbeam, longwire, delta, beam; QSL OK via Club Log OQRS"
+    },
+    {
+     "titel": "Micronesia: Nov 26-Dec 1, 2026 -- V6AIU -- QSL via: Club Log OQRS",
+     "url": "https://www.qrz.com/db/V6AIU",
+     "datum": null,
+     "datum_herkunft": "feed",
+     "auszug": "Nov 26-Dec 1, 2026 -- Micronesia -- V6AIU -- QSL: Club Log OQRS -- Source: OPDX (Nov 7, 2026) -- By JH3AIU fm Truk, Weno I; 80-10m; CW FT8 RTTY; 300-600w"
+    },
+    {
+     "titel": "Falkland Is: Nov 26-Dec 31, 2026 -- VP8TAA -- QSL via: VP8TAA",
+     "url": "https://www.qrz.com/db/VP8TAA",
+     "datum": null,
+     "datum_herkunft": "feed",
+     "auszug": "Nov 26-Dec 31, 2026 -- Falkland Is -- VP8TAA -- QSL: VP8TAA -- Source: TDDX (Nov 16, 2026) -- By MW0KZN; mainly 40-10m, perhaps lower bands; SSB FT8 QRS CW; QSL via MW0KZN direct; operation to continue until Feb 27"
+    },
+    {
+     "titel": "Falkland Is: Nov 26, 2026-Jan 6, 2027 -- VP8TAB -- QSL via: VP8TAB",
+     "url": "https://www.qrz.com/db/VP8TAA",
+     "datum": null,
+     "datum_herkunft": "feed",
+     "auszug": "Nov 26, 2026-Jan 6, 2027 -- Falkland Is -- VP8TAB -- QSL: VP8TAB -- Source: 425DXN (Nov 26, 2026) -- By MW0DST; 40-10m; SSB FT8; QSL via MS7DST"
+    },
+    {
+     "titel": "Christmas I: Nov 28-Dec 4, 2026 -- VK9DS -- QSL via: ?",
+     "url": "https://www.qrz.com/db/VK9DS",
+     "datum": null,
+     "datum_herkunft": "feed",
+     "auszug": "Nov 28-Dec 4, 2026 -- Christmas I -- VK9DS -- QSL: ? -- Source: MM0NDX (Oct 9, 2026) -- By VK6DS; 80-6m; SSB CW FT8; logs will be uploaded to Club Log and QRZ upon his return home"
+    },
+    {
+     "titel": "Tonga: Nov 28-Dec 4, 2026 -- A35TV -- QSL via: Club Log OQRS",
+     "url": "https://a35tv.com/",
+     "datum": null,
+     "datum_herkunft": "feed",
+     "auszug": "Nov 28-Dec 4, 2026 -- Tonga -- A35TV -- QSL: Club Log OQRS -- Source: TDDX (Sep 17, 2026) -- By VK2IR VK3YP SV0EG SV1DAY SV1GE HB9EB ; 160-6m; FT8 CW SSB"
+    },
+    {
+     "titel": "Juan Fernandez Is: Dec 5-15, 2026 -- XR0Z -- QSL via: LoTW",
+     "url": "https://www.xr0z.net/",
+     "datum": null,
+     "datum_herkunft": "feed",
+     "auszug": "Dec 5-15, 2026 -- Juan Fernandez Is -- XR0Z -- QSL: LoTW -- Source: OPDX (Aug 14, 2026) -- By CE3VTZ XQ7I fm Alexander Selkirk I (IOTA SA-101, EF96of); 160-6m; CW SSB FT8; QSL via M0URX; dates estimated"
+    },
+    {
+     "titel": "Nauru: Dec 10-16, 2026 -- C21GD -- QSL via: LoTW",
+     "url": "https://www.qrz.com/db/C21GD",
+     "datum": null,
+     "datum_herkunft": "feed",
+     "auszug": "Dec 10-16, 2026 -- Nauru -- C21GD -- QSL: LoTW -- Source: MM0NDX (Oct 31, 2026) -- By JM1GDA fm RI39ll; 80-6m; CW SSB FT8 FT4; QSL via Club Log OQRS"
+    },
+    {
+     "titel": "Falkland Is: Dec 12, 2026-Jan 2, 2027 -- VP8THW -- QSL via: LoTW",
+     "url": "https://www.qrz.com/db/VP8THW",
+     "datum": null,
+     "datum_herkunft": "feed",
+     "auszug": "Dec 12, 2026-Jan 2, 2027 -- Falkland Is -- VP8THW -- QSL: LoTW -- Source: TDDX (Nov 2, 2026) -- By DL7HW; 40 20 17 15 12 10m, focus on 40 20mm; SSB FT8; QSL via DL7HW Buro"
+    },
+    {
+     "titel": "St Helena: Dec 14, 2026-Jan 1, 2027 -- ZD7LC -- QSL via: LoTW",
+     "url": "https://www.qrz.com/db/ZD7LC",
+     "datum": null,
+     "datum_herkunft": "feed",
+     "auszug": "Dec 14, 2026-Jan 1, 2027 -- St Helena -- ZD7LC -- QSL: LoTW -- Source: TDDX (Oct 26, 2026) -- By ZR6LC; 40 20 17 15 12 10m; SSB CW; 5,100w; QSL via Club Log OQRS"
+    },
+    {
+     "titel": "Tanzania: Dec 23, 2026-Jan 6, 2027 -- 5H1RK -- QSL via: LoTW",
+     "url": "https://www.qrz.com/db/5H1RK",
+     "datum": null,
+     "datum_herkunft": "feed",
+     "auszug": "Dec 23, 2026-Jan 6, 2027 -- Tanzania -- 5H1RK -- QSL: LoTW -- Source: MM0NDX (Sep 2, 2026) -- By SP3RK fm Bwejuu, Unguja I (IOTA AF-032) Zanzibar I; 20 17 15 12 10m; FT8 FT4 FT2, some CW; QRP; holiday style operation"
+    },
+    {
+     "titel": "Micronesia: Jan 14-22, 2027 -- V6XG -- QSL via: LoTW",
+     "url": "https://www.qrz.com/db/V6XG",
+     "datum": null,
+     "datum_herkunft": "feed",
+     "auszug": "Jan 14-22, 2027 -- Micronesia -- V6XG -- QSL: LoTW -- Source: MM0NDX (Sep 16, 2026) -- By JA1XGI fm Chuuk I (IOTA OC-011, QJ57wk); 160-6m, focus on 160m for EU NA SA; CW SSB + digital; 500w; verticals; holiday style operation; QSL via Club Log OQRS or JA1XGI (B/d)"
+    },
+    {
+     "titel": "Burkina Faso: Jan 17-24, 2027 -- XT2MAX -- QSL via: LoTW",
+     "url": "https://www.qrz.com/db/XT2MAX",
+     "datum": null,
+     "datum_herkunft": "feed",
+     "auszug": "Jan 17-24, 2027 -- Burkina Faso -- XT2MAX -- QSL: LoTW -- Source: MM0NDX (Sep 8, 2026) -- By DK1MAX fm Ouagadougou; HF; CW SSB FT8; 100w; vertical, OCF dipole; QSL via DK1MAX"
+    },
+    {
+     "titel": "Sint Maarten: Jan 19-27, 2027 -- PJ7 -- QSL via: LoTW",
+     "url": "https://www.qrz.com/db/N4XTT",
+     "datum": null,
+     "datum_herkunft": "feed",
+     "auszug": "Jan 19-27, 2027 -- Sint Maarten -- PJ7 -- QSL: LoTW -- Source: OPDX (Oct 12, 2026) -- By N4XTT as PJ7/N4XTT fm Simpson Bay; HF; holiday style operation; dates tentative"
+    },
+    {
+     "titel": "Peter I: Feb 1-28, 2027 -- 3Y0L -- QSL via: LoTW",
+     "url": "https://3y0l.com/",
+     "datum": null,
+     "datum_herkunft": "feed",
+     "auszug": "Feb 1-28, 2027 -- Peter I -- 3Y0L -- QSL: LoTW -- Source: MM0NDX (Apr 9, 2026) -- By 19 ops for 2 weeks during February"
+    },
+    {
+     "titel": "Somalia: Feb 15-27, 2027 -- 6O6X -- QSL via: TBA",
+     "url": "https://www.dx-adventure.com/en/home-eng/",
+     "datum": null,
+     "datum_herkunft": "feed",
+     "auszug": "Feb 15-27, 2027 -- Somalia -- 6O6X -- QSL: TBA -- Source: MM0NDX (Jul 2, 2026) -- By ops fm Berbera (LK20mk); HF"
+    },
+    {
+     "titel": "Monaco: Mar 2-9, 2027 -- 3A -- QSL via: LoTW",
+     "url": "https://www.qrz.com/db/3A/WE9G",
+     "datum": null,
+     "datum_herkunft": "feed",
+     "auszug": "Mar 2-9, 2027 -- Monaco -- 3A -- QSL: LoTW -- Source: MM0NDX (Oct 5, 2026) -- By WE9G as 3A/WE9G; 80-6m; FT8 FT4, some SSB CW; vertical, EFHW; QSL via Club Log OQRS or WE9G (B/d)"
+    },
+    {
+     "titel": "South Georgia I: Mar 12-26, 2027 -- VP0SG -- QSL via: M0OXO",
+     "url": "https://www.ardxpeditions.com/dxpeditions/vp0sg",
+     "datum": null,
+     "datum_herkunft": "feed",
+     "auszug": "Mar 12-26, 2027 -- South Georgia I -- VP0SG -- QSL: M0OXO -- Source: F4HEC (Sep 19, 2026) -- By LA7THA LB1QI LB5GI W0ZB DL3ON EI5LA F4HEC G0VJG G4PVM IU2EFB KN2P LA3BO OE7PGI OK2WX UR8UQ UT5UY; 160-6m; CW SSB + digital and QO100; 6 stns, 24/24 hrs; dates tentative"
+    },
+    {
+     "titel": "South Cook Is: Apr 12-22, 2027 -- E51RAR -- QSL via: LoTW",
+     "url": "https://www.qrz.com/db/E51RAR",
+     "datum": null,
+     "datum_herkunft": "feed",
+     "auszug": "Apr 12-22, 2027 -- South Cook Is -- E51RAR -- QSL: LoTW -- Source: MM0NDX (Nov 13, 2026) -- By WA7RAR fm Rarotonga I; 20-10m; SSB CW; POTA activation; QSL via WA7RAR direct"
+    },
+    {
+     "titel": "French Polynesia: May 17-24, 2027 -- FO -- QSL via: LoTW",
+     "url": "https://www.qrz.com/db/FO/WE9G",
+     "datum": null,
+     "datum_herkunft": "feed",
+     "auszug": "May 17-24, 2027 -- French Polynesia -- FO -- QSL: LoTW -- Source: MM0NDX (Oct 26, 2026) -- By WE9G as FO/WE9G fm Mangareva I (IOTA OC-063); 80-6m; FT8 FT4, some SSB CW; QSL via Club Log OQRS"
+    },
+    {
+     "titel": "Lord Howe I: May 24-Jun 7, 2027 -- VK2LHW -- QSL via: LoTW",
+     "url": "https://lhi-2027.topdx.de/",
+     "datum": null,
+     "datum_herkunft": "feed",
+     "auszug": "May 24-Jun 7, 2027 -- Lord Howe I -- VK2LHW -- QSL: LoTW -- Source: DL2AWG (Aug 5, 2026) -- By DL2AWG DF4GV DL2AMD DL2SAX DL1KWK DL6RY DL4VK DJ7TO EA5GVH DL4SVA; HF + 6m; SSB CW + digital; 4 stns, 24/7; QSL via Club Log OQRS or DL2AWG"
+    },
+    {
+     "titel": "Pitcairn I: May 27-Jun 12, 2027 -- VP6W -- QSL via: LoTW",
+     "url": "https://www.qrz.com/db/VP6W",
+     "datum": null,
+     "datum_herkunft": "feed",
+     "auszug": "May 27-Jun 12, 2027 -- Pitcairn I -- VP6W -- QSL: LoTW -- Source: MM0NDX (Oct 26, 2026) -- By WE9G fm CG44ww; 80-6m; FT8 FT4, some SSB CW; QSL via Club Log OQRS"
+    },
+    {
+     "titel": "East Malaysia: Jun 4-20, 2027 -- 9M8T -- QSL via: LoTW",
+     "url": "https://cqdx.my/9m8t/",
+     "datum": null,
+     "datum_herkunft": "feed",
+     "auszug": "Jun 4-20, 2027 -- East Malaysia -- 9M8T -- QSL: LoTW -- Source: OPDX (Sep 20, 2026) -- By 9M8WIN 9M8BAT 9M2WAZ 9M2MAD 9M2RSI 9M2DOC 9M2SPN 9M8LJW 9W8VYY fm Big Talang-Talang I, Sarawak, (IOTA OC-165, OJ41vv); 80-6m, perhaps 160m; CW SSB + FT modes; QSL via Club Log OQRS, 9W8ZZK direct (include 4USD)"
+    },
+    {
+     "titel": "St Pierre and Miquelon: Jun 26-Jul 13, 2027 -- FP -- QSL via: LoTW",
+     "url": "https://www.kv1j.com/fp/July27.html",
+     "datum": null,
+     "datum_herkunft": "feed",
+     "auszug": "Jun 26-Jul 13, 2027 -- St Pierre and Miquelon -- FP -- QSL: LoTW -- Source: MM0NDX (Nov 9, 2026) -- By KV1J as FP/KV1J; 80-6m; SSB CW FT8; QSL via Club Log OQRS or KV1J direct; QRV for IARU contest"
+    },
+    {
+     "titel": "Cambodia: Nov 13-23, 2027 -- XU7X -- QSL via: M0URX",
+     "url": "https://xu7cambdx-8jdsr6a4.manus.space/",
+     "datum": null,
+     "datum_herkunft": "feed",
+     "auszug": "Nov 13-23, 2027 -- Cambodia -- XU7X -- QSL: M0URX -- Source: PY2WAS (Aug 2, 2026) -- By 24 ops fm Koh Rong I (IOTA AS-133, OK10pq, WWFF XU-0008); 7 stns; 160-6m; CW SSB FT8 FT4 RTTY PSK31; auto-LoTW after 1 year"
+    }
+   ]
+  },
+  {
+   "id": "amsat-na",
+   "name": "AMSAT-NA",
+   "sprache": "en",
+   "rubriken": [
+    "satellit"
+   ],
+   "kern": false,
+   "nur_hinweis": false,
+   "status": "ok",
+   "anzahl": 1,
+   "hinweise": [
+    "https://www.amsat.org/feed/: 10 Einträge im Feed, 1 im Zeitraum"
+   ],
+   "eintraege": [
+    {
+     "titel": "ANS-333 AMSAT News Service Weekly Bulletins",
+     "url": "https://www.amsat.org/ans-333-amsat-news-service-weekly-bulletins/",
+     "datum": "2026-11-29",
+     "datum_herkunft": "feed",
+     "auszug": "AMSAT News Service ANS-333 November 29, 2026 In this edition: * IARU Approves Seven New Satellites * Chinese Rocket Lands in Minnesota Cornfield * Communications Glitch Mars Voyager 1 Celebration * AmsatDroid is Now on Google Play * Robot Successfully Builds in Space * Changes to AMSAT TLE Distribution for Nov. 27, 2026 * ARISS News * AMSAT Ambassador Activities * Satellite Shorts from All Over The AMSAT® News Service bulletins are a free, weekly news and information service of AMSAT, The Radio Amateur Satellite Corporation. ANS publishes news related to Amateur Radio in Space including reports on the activities of a worldwide group of Amateur Radio operators who share an active interest in designing, building, launching and communicating through analog and digital Amateur Radio satellites. The news feed on https://www.amsat.org publishes news of Amateur Radio in Space as soon as our volunteers can post it. Please send any amateur satellite news or reports to: ans-editor [at] amsat.org You can sign up for free e-mail delivery of the AMSAT News Service Bulletins via the ANS List; to join this list see: https://mailman.amsat.org/postorius/lists/ans.amsat.org/ IARU Approves Seven New Satellites The International Amateur Radio Union (IARU) coordinates frequencies for legitimate amateur radio satellites and acts as a watchdog against encroachment of non-amateur operations in our satellite bands. In November, the IARU completed coordination for seven upcoming amateur satellite misstions: MANTIS Dalhousie University A 3U CubeSat that utilizes a single communications system, the EnduroSat UHF II transceiver, for command, telemetry, and data downlink functions. As a result, amateur radio frequencies are used to support both spacecraft operations and the transmission of mission-related data. The primary objective of M.A.N.T.I.S., a Canadian Space Agency CubeSats Initiative in Canada for STEM (CUBICS) mission, is to provide post-secondary students with practical, hands-on experience throughout the complete lifecycle of a CubeSat mission, including its design, development, testing, launch, and operation. The payload is intended to collect Earth observation imagery for the study of algal bloom detection. Captured imagery will be processed and analyzed using artificial intelligence and advanced image-processing techniques in orbit to investigate the feasibility of identifying algal bloom events from spacebased observations. All non-amateur-radio mission activities are conducted as part of an educational and research-focused university CubeSat program and are undertaken solely for educational, scientific, and technology demonstration purposes. The mission has no commercial purpose. Proposing a UHF downlink using 2GFSK at 6 kbps data rate. The telemetry data will be downlinked using the standard AX.25 packetization format. Payload information and data will be downlinked using the ESPS (Endurosat protocol stack). Planning a CSA launch via Exolaunch with Space X into a 510 km SSO. Q3 2027. More info at https://dsslabs.ca/ **Up and downlinks on 436.830 MHz have been coordinated** BAMA-2 (2026) UASPACE, The University of Alabama A 3U CubeSat. BAMA-2 will be the first satellite to be launched into orbit from The University of Alabama. The mission will conduct a flight demonstration of a drag sail module by rapidly deorbiting the satellite. The mission will start with deployment of CubeSat from the ISS, followed by deployment of the drag sail after two-line element tracking data has been refined. BAMA-2 is a re-flight of BAMA-1 which failed to reach orbit in 2021. The BAMA-2 mission has previously received coordination from IARU in 2023. This request is resubmitted due to delays in launch, as requested by IARU. This space station will be in a stable orbit for only a short time before the drag sail is deployed. Once the drag sail is deployed, the orbit will rapidly decay.The mission has not changed since it was coordinated in 2023. Proposing a UHF downlink using 2k4 GMSK with AX25. More info at https://uaspace.ua.edu/ **A downlink on 437.460 MHz has been coordinated** SCALAR Washington University in St. Louis SCALAR is a 1U CubeSat and our student club’s first ever satellite mission. Its serves to demonstrate that our club can successfully launch a satellite mission from initial planning to orbital operations. It also contains custom made magnetorquers, two torque rods and one embedded PCB board, which aim to demonstrate 3-axis ADCS control absent reaction wheels and propulsion systems. We will evaluate the success of the magnetorquers in their ability to generate simple rotational torque, verified by an onboard IMU, and in pointing accuracy via photodiodes on each face of the satellite. The nature of the mission is educational because all students involved begin with no knowledge of satellites and develop themselves through their work making the satellite real. Our mission contributes to the advancement of the amateur satellite …"
+    }
+   ]
+  },
+  {
+   "id": "amsat-dl",
+   "name": "AMSAT-DL",
+   "sprache": "de",
+   "rubriken": [
+    "satellit"
+   ],
+   "kern": false,
+   "nur_hinweis": false,
+   "status": "leer",
+   "anzahl": 0,
+   "hinweise": [
+    "https://amsat-dl.org/feed/: 10 Einträge im Feed, 0 im Zeitraum"
+   ],
+   "eintraege": []
+  },
+  {
+   "id": "oevsv",
+   "name": "ÖVSV",
+   "sprache": "de",
+   "rubriken": [
+    "verband",
+    "regulatorik"
+   ],
+   "kern": false,
+   "nur_hinweis": false,
+   "status": "ok",
+   "anzahl": 1,
+   "hinweise": [
+    "https://www.oevsv.at/: 5 Kandidaten, 3 davon schon bekannt"
+   ],
+   "eintraege": [
+    {
+     "titel": "Balkon Wetterstation",
+     "url": "https://www.oevsv.at/oevsv/aktuelles/Balkon-Wetterstation-00001/",
+     "datum": null,
+     "datum_herkunft": "unbekannt",
+     "auszug": "QSP - Amateurfunkjournal des ÖVSV ÖVSV Amateurfunkzentrum Wiener Neudorf Was ist Amateurfunk? Wie werde ich Funkamateur? UKW-Referat (Bandpläne, Relais etc.) VHF/UHF/SHF Aktivitätscontests Dieser Abend widmete sich dem Funkamateuer Netzwerk Meshcom. Dieses Meshnetzwerk zeichnet sich durch besonders gute techische Eigenschaften aus. Neben deutlich höherer Verlässlichkeit gegenüber anderer Mesh Techniken bietet Meshcom vor allem deutlich mehr Technik Möglichkeiten. Kurt und Arnold präsentierten zur Einleitung grundsätzliches zu Meschcom. Das Kernthema des Abends war das Aufnehmen von Messwerten …"
+    }
+   ]
+  },
+  {
+   "id": "uska",
+   "name": "USKA",
+   "sprache": "de",
+   "rubriken": [
+    "verband",
+    "regulatorik",
+    "technik"
+   ],
+   "kern": false,
+   "nur_hinweis": false,
+   "status": "ok",
+   "anzahl": 6,
+   "hinweise": [
+    "https://uska.ch/de/news/: 20 Kandidaten, 7 davon schon bekannt"
+   ],
+   "eintraege": [
+    {
+     "titel": "FT4 im Weihnachtscontest",
+     "url": "https://uska.ch/de/ft8-und-ft4-im-weihnachtscontest/",
+     "datum": null,
+     "datum_herkunft": "unbekannt",
+     "auszug": "An beiden Contest-Samstagen gibt es eine Stunde digitalen Betrieb. Die Kantonskürzel tauscht die neue Software WSJT-SWISS 3.x aus. Der Christmas Contest der USKA gehört zum Dezember wie das abendliche Rauschen zum 80-Meter-Band. Dieses Jahr kommen auch jene OM und YLs zum Zug, die ihre QSOs lieber digital als analog abwickeln: FT4 ist auf 40 und 80 Metern zugelassen. Dankbares Contest-Format Für die HB3-Kolleginnen und -Kollegen bedeutet das: Auch sie können mitmachen. Und im Digitalbetrieb entscheidet weniger die Contest-Routine als eine sauber eingestellte Station über den Erfolg. Den …"
+    },
+    {
+     "titel": "Barrierefrei loggen am USKA-Weihnachtscontest",
+     "url": "https://uska.ch/de/barrierefrei-loggen-am-uska-weihnachtscontest/",
+     "datum": null,
+     "datum_herkunft": "unbekannt",
+     "auszug": "Mit welchem Logprogramm können blinde und sehbehinderte Funkamateure an einem Contest teilnehmen? Wolfgang, HB9CCS, empfiehlt dafür das EU-DX-Contestprogramm von N3FJP. Es lässt sich gut mit einem Screenreader bedienen und kann mit wenigen Anpassungen auch für den USKA-Weihnachtscontest verwendet werden. Registrierung vor dem Contest Das Programm ist kostenpflichtig. Ohne Registrierung lassen sich nur 30 Verbindungen loggen, und die Registrierung kostet 8.99 US-Dollar. Am besten registriert man es vor dem Contest. Anleitung im nächsten HBradio Wie man das Programm einrichtet und das Log nach …"
+    },
+    {
+     "titel": "Einladung: Chlause-Hock im «Birch»",
+     "url": "https://uska.ch/de/einladung-chlause-hock-im-birch/",
+     "datum": null,
+     "datum_herkunft": "unbekannt",
+     "auszug": "Wie letztes Jahr veranstaltet HB9FS wieder einen Chlause-Hock. Es soll wie üblich ein gemütlicher Nachmittag mit Gleichgesinnten werden. Der Kanonenofen wird alle schön warm halten, und dank Solar- oder Generatorstrom wird es auch hell sein. Selbstverständlich wird passend zum Thema Speis und Trank organisiert. Wenn jemand etwas Spezielles wünscht, kann sie/er es gerne mitbringen. Datum: Samstag, 28. November Zeit: 14 Uhr Ort: im «Birch» Das «Birch» ist leicht zu finden: Einfach «HB9FS» in Google Maps eingeben. Es befindet sich unterhalb der Verbindungsstrasse Füllinsdorf–Giebenach, an der …"
+    },
+    {
+     "titel": "Neue WhatsApp-Gruppe für blinde und sehbehinderte Funkamateure",
+     "url": "https://uska.ch/de/neue-whatsapp-gruppe-fuer-blinde-und-sehbehinderte-funkamateure/",
+     "datum": null,
+     "datum_herkunft": "unbekannt",
+     "auszug": "Die IG Blind HAMs Switzerland hat eine WhatsApp-Gruppe gegründet. Sie soll blinde und sehbehinderte Funkamateurinnen und Funkamateure in der Schweiz vernetzen und steht allen Interessierten offen. Die Interessengemeinschaft Blind HAMs Switzerland bietet ab sofort eine eigene WhatsApp-Gruppe an. Sie dient dem Austausch unter blinden und sehbehinderten Funkamateur/-innen in der Schweiz. Willkommen sind ausdrücklich auch OM und YLs, die selbst nicht betroffen sind, sich aber für das Thema interessieren und etwas beitragen möchten. Spass am Hobby Ob Einsteiger/-in oder alter Hase, welche …"
+    },
+    {
+     "titel": "Reminder: Notfunk-Tagung am 10. Oktober 2026",
+     "url": "https://uska.ch/de/reminder-notfunk-tagung-am-samstag-10-oktober-2026/",
+     "datum": null,
+     "datum_herkunft": "unbekannt",
+     "auszug": "Am nächsten Samstag ist es soweit: Die USKA lädt zur EmComm-Tagung 2026 nach Brütten ein. Erstmals richtet sich die Fachtagung gezielt auch an Vertreterinnen und Vertreter von Behörden und Rettungsorganisationen. Das erwartet dich: Behördenblock: Dominik Schwerzmann, HB3YQP, Leiter des Amts für Bevölkerungsschutz, Zivilschutz und Militär des Kantons Zug, berichtet aus der Praxis der Zusammenarbeit zwischen Behörden und Funkamateuren. Die «letzte Meile»: Vorgestellt wird ein speziell konzipiertes Notfunk-Rack, das Jedermannsfunk wie CB-Funk und PMR-446 in das Einsatzkonzept einbindet (siehe …"
+    },
+    {
+     "titel": "Veranstaltungstipp: «Matrix trifft Smith Chart»",
+     "url": "https://uska.ch/de/veranstaltungstipp-matrix-trifft-smith-chart/",
+     "datum": null,
+     "datum_herkunft": "unbekannt",
+     "auszug": "Tuner im Shack oder am Fusspunkt – was ändert sich wirklich? Wie viel Leistung verschwindet im Tuner, wie viel in der Speiseleitung? Welche Bauteile braucht es, um einen Ganzwellendipol sauber an 50 Ohm anzupassen? Wie lang muss ein Viertelwellentransformator aus einem bestimmten Koaxialkabel sein, damit er funktioniert – und was kostet das an Verlust? Solche Fragen stehen im Zentrum des Vortrags «Matrix trifft Smith Chart: Wie man HF-Netzwerke simuliert und anpasst (a fool with a tool is still a fool)». Mathias HB9FRV erklärt die nötige Theorie kompakt und führt dann direkt in die Praxis: Er …"
+    }
+   ]
+  },
+  {
+   "id": "arrl",
+   "name": "ARRL News",
+   "sprache": "en",
+   "rubriken": [
+    "verband",
+    "technik"
+   ],
+   "kern": false,
+   "nur_hinweis": false,
+   "status": "leer",
+   "anzahl": 0,
+   "hinweise": [
+    "https://www.arrl.org/news: 8 Kandidaten, 3 davon schon bekannt",
+    "Nur ältere Meldungen gefunden, z. B.: 2026-11-20 (liste) 2026 ARRL Board of Directors Election Results; 2026-11-18 (liste) Doreen Bogdan-Martin, KD2JTX, Re-elected ITU Secre; 2026-11-09 (liste) 2026 Veterans Day - Amateur Radio Events. ARRL Clo"
+   ],
+   "eintraege": []
+  },
+  {
+   "id": "rtl-sdr",
+   "name": "RTL-SDR Blog",
+   "sprache": "en",
+   "rubriken": [
+    "technik"
+   ],
+   "kern": false,
+   "nur_hinweis": false,
+   "status": "ok",
+   "anzahl": 8,
+   "hinweise": [
+    "https://www.rtl-sdr.com/feed/: 8 Einträge im Feed, 8 im Zeitraum"
+   ],
+   "eintraege": [
+    {
+     "titel": "CyberEther V2 Released: GPU-Accelerated SDR Flowgraphs with Python Blocks, Tiling Displays and an Optional AI Assistant",
+     "url": "https://www.rtl-sdr.com/cyberether-v2-released-gpu-accelerated-sdr-flowgraphs-with-python-blocks-tiling-displays-and-an-optional-ai-assistant/",
+     "datum": "2026-11-27",
+     "datum_herkunft": "feed",
+     "auszug": "Luigi Cruz, the developer behind CyberEther and BirriaSDR, which we posted about back in October , has announced the release of CyberEther v2.0.0 . CyberEther is an open-source, GPU-accelerated signal processing and visualization framework that Luigi has been developing since 2021. Luigi programs GPUs for SETI research at the Allen Telescope Array, and CyberEther is a tool he built for the job, written from scratch on Vulkan, Metal, and WebGPU. It runs on Windows, macOS, Linux, and the …"
+    },
+    {
+     "titel": "Turning the Raspberry Pi 5’s Onboard BCM43455 Wi-Fi Chip into a Receive-Only SDR",
+     "url": "https://www.rtl-sdr.com/turning-the-raspberry-pi-5s-onboard-bcm43455-wi-fi-chip-into-a-receive-only-sdr/",
+     "datum": "2026-11-27",
+     "datum_herkunft": "feed",
+     "auszug": "Inspired by the ESP32 ESP-SDR work , TheOddSock has posted on Reddit about ' pi5-wifi-sdr ', which turns the Raspberry Pi 5's onboard Broadcom BCM43455c0 Wi-Fi chip into an experimental receive-only SDR. It repurposes a diagnostic collector in the chip that normally records only short baseband captures, as explained in the technical report . With patched firmware and a modified brcmfmac driver, the chip streams continuous I/Q at 833.33 kSPS on 2.4 GHz or 769.23 kSPS on 5 GHz (limited by the …"
+    },
+    {
+     "titel": "Airspace Monitor: A 24/7 Sydney Airband and ADS-B Station with Local AI Transcription and an ADS-B-Steered PTZ Camera",
+     "url": "https://www.rtl-sdr.com/airspace-monitor-a-24-7-sydney-airband-and-ads-b-station-with-local-ai-transcription-and-an-ads-b-steered-ptz-camera/",
+     "datum": "2026-11-27",
+     "datum_herkunft": "feed",
+     "auszug": "Thank you to Elvin Tan (VK7KSM) for writing in and sharing Airspace Monitor , an automated \"amateur ATC tower\" hobby project that runs 24/7 from a mini PC at Elvin's home in Sydney, Australia. It receives ADS-B and Sydney's VHF ATC channels, transcribes the ATC audio, and films the aircraft it is tracking. An RX-888 MK2 with a patched dump1090 receives ADS-B, while a clone RSP1 running at 8 MS/s covers eight Sydney VHF ATC channels at once. Elvin wrote a multi-channel AM airband receiver in …"
+    },
+    {
+     "titel": "Turning a $26 ESP32-C5 Touchscreen Board into a Standalone KiwiSDR and Web888 Receiver",
+     "url": "https://www.rtl-sdr.com/turning-a-26-esp32-c5-touchscreen-board-into-a-standalone-kiwisdr-and-web888-receiver/",
+     "datum": "2026-11-27",
+     "datum_herkunft": "feed",
+     "auszug": "Earlier this month, we posted about ESPica32 , a standalone ESP32 radio for tuning any KiwiSDR. Now Petr Novák (OK1IBM) has written in to share a similar project: a touchscreen KiwiSDR and Web888 receiver built on the Waveshare ESP32-C5-Touch-LCD-2.8. The roughly US$26 board already includes a 2.8-inch display, ES8311 audio codec, amplifier, and speaker, so you don't need a custom PCB. With no RF hardware of its own, the receiver connects over 2.4 or 5 GHz Wi-Fi to public or private KiwiSDR and …"
+    },
+    {
+     "titel": "Ground Station Update: Now Decodes ADS-B, Radiosondes, Meshtastic and APRS",
+     "url": "https://www.rtl-sdr.com/ground-station-update-now-decodes-ads-b-radiosondes-meshtastic-and-aprs/",
+     "datum": "2026-11-27",
+     "datum_herkunft": "feed",
+     "auszug": "Back in March, we posted about Ground Station , an open-source, browser-based platform that handles satellite pass prediction, SDR reception, antenna rotator control, recording, and decoding from a single web interface. The developer, Efstratios Goudelis (aka sgoudelis on GitHub), recently wrote in to share that many features have been added since then. Efstratios notes that the new features include: Working LoRa reception and Meshtastic decoding ADS-B aircraft tracking Weather-balloon …"
+    },
+    {
+     "titel": "MultiScan SDR Update: Adds Satellite Tracking, a Learning Signal Classifier and Smarter Full Spectrum Scans",
+     "url": "https://www.rtl-sdr.com/multiscan-sdr-update-adds-satellite-tracking-a-learning-signal-classifier-and-smarter-full-spectrum-scans/",
+     "datum": "2026-11-27",
+     "datum_herkunft": "feed",
+     "auszug": "Earlier this month we posted about MultiScan SDR , a multi-band scanner and decoder suite for Windows and macOS that supports the RTL-SDR, Airspy, HackRF, SDRplay and other SDRs. The developer, Mike, has now written in to let us know that version 1.5.9.9 has been released with several new features. The main addition is a satellite mode with pass predictions, a sky plot or world map ground track, and orbit data loaded automatically from Celestrak. A VFO with Doppler tracking and AFC follows the …"
+    },
+    {
+     "titel": "Saturn IE and RE: A 16-Bit FPGA and Raspberry Pi CM5 Based HF SDR Transceiver and Test Instrument Coming to Crowd Supply",
+     "url": "https://www.rtl-sdr.com/saturn-ie-and-re-a-16-bit-fpga-and-raspberry-pi-cm5-based-hf-sdr-transceiver-and-test-instrument-coming-to-crowd-supply/",
+     "datum": "2026-11-27",
+     "datum_herkunft": "feed",
+     "auszug": "Thank you to Abhishek Prakash from SignalTech for reaching out and sharing news about Saturn IE and Saturn RE, two upcoming boards currently in pre-launch on Crowd Supply . Both are built around an AMD Artix-7 XC7A200T FPGA, a 16-bit 122.88 MSPS ADC, a 16-bit DAC, and a Raspberry Pi Compute Module 5, and both support standalone use with HDMI and a touchscreen. Saturn RE is the SDR version. SignalTech's website describes it as an HF to 6 m (9 kHz - 60 MHz) transceiver with two coherent 16-bit …"
+    },
+    {
+     "titel": "Game SIGINT: An 8-Bit Style Signals Intelligence Simulation Game with SDR Rig Building, Decryption and Satellite Tracking",
+     "url": "https://www.rtl-sdr.com/game-sigint-an-8-bit-style-signals-intelligence-simulation-game-with-sdr-rig-building-decryption-and-satellite-tracking/",
+     "datum": "2026-11-26",
+     "datum_herkunft": "feed",
+     "auszug": "Over on GitHub, YD1RUH (Octacons), whose Tactical_FSK_Modem software we posted about back in April , has released \"Game SIGINT\" , a pixel-styled signals intelligence simulation game for Windows. The player is an operator in a SIGINT room who receives fictional reports about jammed harbor radios, a fake cell tower, GPS spoofing, and passing satellites. Each mission involves building an RF chain from a choice of seven SDRs, eight antennas, cables, and an LNA. You then sweep a simulated spectrum …"
+    }
+   ]
+  },
+  {
+   "id": "hackaday",
+   "name": "Hackaday, Radio",
+   "sprache": "en",
+   "rubriken": [
+    "technik"
+   ],
+   "kern": false,
+   "nur_hinweis": false,
+   "status": "ok",
+   "anzahl": 3,
+   "hinweise": [
+    "https://hackaday.com/category/radio-hacks/feed/: 7 Einträge im Feed, 3 im Zeitraum"
+   ],
+   "eintraege": [
+    {
+     "titel": "FARTing Packets Over the Mountains with LinHT SDR",
+     "url": "https://hackaday.com/2026/11/28/farting-packets-over-the-mountains-with-linht-sdr/",
+     "datum": "2026-11-28",
+     "datum_herkunft": "feed",
+     "auszug": "Sometimes, you just have to play Quake over a handheld Linux software-defined radio — the LinHT, in the case of [Vlastimil Slinták]. That SDR isn’t set up for WiFi, so [Vlastimil] did what anyone would do: write his own TCP/IP-based packet networking protocol, called Fast Amateur Radio Transport, or FART . Yes, FART. We love it already. Using the SX1255 in the LinHT handheld, the software modem looks to your laptop like any USB network adapter. Most networks aren’t transmitting on the 70cm …"
+    },
+    {
+     "titel": "RF Remote Cloning Without the Benefit of an SDR",
+     "url": "https://hackaday.com/2026/11/24/rf-remote-cloning-without-the-benefit-of-an-sdr/",
+     "datum": "2026-11-24",
+     "datum_herkunft": "feed",
+     "auszug": "It’s difficult to overstate just how transformative the RTL-SDR project was for the hobbyist. It wasn’t that software-defined radios didn’t exist before that, of course. It’s that folks like us didn’t have access to them. Suddenly any hacker or maker with $20 to spare could peek in on how all sorts of devices were talking to each other, and we’re still seeing the practical applications of this new capability more than a decade later. But snooping on higher frequencies usually requires …"
+    },
+    {
+     "titel": "ESP Microcontrollers as Analog Radios",
+     "url": "https://hackaday.com/2026/11/23/esp-microcontrollers-as-analog-radios/",
+     "datum": "2026-11-24",
+     "datum_herkunft": "feed",
+     "auszug": "The release of the hidden SDR functionality in the radio section of Espressif microcontrollers has led to an explosion of SDR hacking, both transmit and receive. We’ve seen SDR front ends and spectrum analysers, but [Kaboom748] has made the process even easier for users of traditional analogue modes . Do you need AM, FM, or SSB? The repository has ready-to-go software, in both transmit and receive. Interestingly, it provides a reminder that these hacks work on the ESP8266 as well as the ESP32 …"
+    }
+   ]
+  },
+  {
+   "id": "amateurradio-com",
+   "name": "AmateurRadio.com",
+   "sprache": "en",
+   "rubriken": [
+    "technik",
+    "verband"
+   ],
+   "kern": false,
+   "nur_hinweis": false,
+   "status": "ok",
+   "anzahl": 2,
+   "hinweise": [
+    "https://www.amateurradio.com/feed: 25 Einträge im Feed, 2 im Zeitraum"
+   ],
+   "eintraege": [
+    {
+     "titel": "Amateur Radio Weekly – Issue 449",
+     "url": "https://www.amateurradio.com/amateur-radio-weekly-issue-449/",
+     "datum": "2026-11-28",
+     "datum_herkunft": "feed",
+     "auszug": "TCP/IP over the air with LinHT Fast Amateur Radio Transport carries Internet Protocol (IP) packets on a shared channel in the 70 cm Amateur band. M17 Project Ribbit hops onto the web Ribbit turns any radio into a digital text messaging service. Open Research Institute The Thanksgiving 1986 DX opening that flooded North American dials […]"
+    },
+    {
+     "titel": "LHS Episode #639: ContestLogX Beta",
+     "url": "https://www.amateurradio.com/lhs-episode-639-contestlogx-beta/",
+     "datum": "2026-11-23",
+     "datum_herkunft": "feed",
+     "auszug": "Hello and welcome back everyone! You're joining us for episode 639 of Linux in the Ham Shack, the most terrific amateur radio podcast on the internet! This week we're sharing news about what has been going on in our lives, as well as talking about a ContestLogX Beta."
+    }
+   ]
+  },
+  {
+   "id": "twiar",
+   "name": "This Week in Amateur Radio",
+   "sprache": "en",
+   "rubriken": [
+    "verband",
+    "dx",
+    "technik",
+    "satellit"
+   ],
+   "kern": false,
+   "nur_hinweis": true,
+   "status": "fehler",
+   "anzahl": 0,
+   "fehler": "RuntimeError: https://twiar.net/?feed=rss2: ParseError: Feed nicht lesbar",
+   "hinweise": [],
+   "eintraege": []
+  }
+ ]
+}
