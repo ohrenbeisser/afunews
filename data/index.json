@@ -1,6 +1,18 @@
 {
-  "aktualisiert": "2026-11-22T06:00:26+01:00",
+  "aktualisiert": "2026-11-29T06:03:38+01:00",
   "wochen": [
+    {
+      "kw": "2026-W48",
+      "datei": "2026/2026-W48.json",
+      "erstellt": "2026-11-29T06:03:38+01:00",
+      "anzahl_meldungen": 31
+    },
+    {
+      "kw": "2026-W48",
+      "datei": "2026/2026-W48.json",
+      "erstellt": "2026-11-29T06:03:34+01:00",
+      "anzahl_meldungen": 31
+    },
     {
       "kw": "2026-W47",
       "datei": "2026/2026-W47.json",

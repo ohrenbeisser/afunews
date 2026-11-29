@@ -1,0 +1,761 @@
+{
+  "kw": "2026-W48",
+  "zeitraum": {
+    "von": "2026-11-23",
+    "bis": "2026-11-29"
+  },
+  "erstellt": "2026-11-29T06:03:38+01:00",
+  "ueberblick": "Der DARC meldet einen Sicherheitsvorfall beim Ticketshop-Dienstleister der Messe Friedrichshafen, bei dem Zugangsdaten von Kundenkonten abgeflossen sind; betroffen sein können auch DARC-Adressen. Das Notfunkreferat nutzt einen Tagesschau-Bericht über fehlende Vorsorge bei einem Satellitenausfall für die Pressearbeit. Am Wochenende lief der CQ WW DX CW Contest, dazu sind DXpeditionen aus Tonga, von den Britischen Jungferninseln und den Kapverden aktiv. Die IARU hat die Frequenzkoordination für sieben weitere Amateurfunksatelliten abgeschlossen. Für Dezember sind die Meteor-Scatter-QSO-Party von HamSCI, der ARRL 160 m Contest und der Antimatter Award angekündigt.",
+  "ausbreitung": "Laut DARC-Funkwetterbericht vom 25. November war das Weltraumwetter überwiegend ruhig: solarer Flux unter 90, Sonnenfleckenzahl 23, Kp meist 1 bis 2. Am 28. November erreichte die Geomagnetik kurz nach Mitternacht UTC kurzzeitig Kp 4. Die Kurzwellenbänder gelten als überwiegend offen, die besten DX-Chancen bieten 15m, 20m, 40m und 80m, vor allem nachts und morgens. Für das Wochenende erwartete der Bericht einen leichten Anstieg der Sonnenaktivität sowie aktive bis stürmische Phasen durch schnelle Sonnenwindströme eines koronalen Lochs.",
+  "meldungen": [
+    {
+      "id": "2026-W48-001",
+      "typ": "artikel",
+      "rubrik": "veranstaltung",
+      "titel": "Datendiebstahl im Ticketshop der Messe Friedrichshafen",
+      "zusammenfassung": "Beim technischen Dienstleister des Online-Shops der Messe Friedrichshafen gab es einen Sicherheitsvorfall, bei dem auch Kundenkonten mit Benutzernamen und Kennwörtern entwendet wurden. Die Messe richtet die HAM RADIO aus, deshalb können auch DARC-Mitglieder mit ihrer DARC-Adresse betroffen sein. Wer einen Account im Ticketshop hat, sollte das Kennwort ändern.",
+      "quelle": {
+        "name": "DARC",
+        "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/sicherheitsvorfall-im-ticketshop-der-messe-friedrichshafen/",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-11-27",
+      "wichtigkeit": 1,
+      "region": "DL",
+      "tags": [
+        "HAM RADIO",
+        "Messe Friedrichshafen",
+        "Sicherheit"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W48-002",
+      "typ": "artikel",
+      "rubrik": "verband",
+      "titel": "Notfunkreferat nutzt Tagesschau-Bericht zum Satellitenausfall für Pressearbeit",
+      "zusammenfassung": "Die Tagesschau berichtete am 23. November nach Recherchen von WDR, NDR und Süddeutscher Zeitung, dass es in Deutschland keinen Krisenplan für einen großflächigen Satellitenausfall gibt. Das DARC-Referat für Not- und Katastrophenfunk nahm das zum Anlass für eine Pressemeldung, die auf die Kompetenz der Funkamateure in diesem Bereich hinweist. Ortsverbände, die von Presse oder Gemeinde angesprochen werden, können sich per E-Mail an das Referat wenden.",
+      "quelle": {
+        "name": "DARC",
+        "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/tagesschau-bericht-zum-satelliten-ausfall-notfunkreferat-bringt-funkamateure-ins-gespraech/",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-11-23",
+      "wichtigkeit": 2,
+      "region": "DL",
+      "tags": [
+        "Notfunk",
+        "Katastrophenschutz",
+        "Pressearbeit"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W48-003",
+      "typ": "artikel",
+      "rubrik": "verband",
+      "titel": "DARC-Mitgliedschaft Pro: Anstecknadel nur noch auf Wunsch",
+      "zusammenfassung": "Die Pro-Nadel wird künftig nur noch auf ausdrücklichen Wunsch verschickt. Wer sie erhalten will, muss bis zum 2. Dezember 2026 im Mitgliederbereich des DARC das entsprechende Häkchen setzen und speichern. Die eingesparten Mittel sollen den Förderprojekten zugutekommen, 2026 dem Aufbau von Schul- und Hochschulstationen.",
+      "quelle": {
+        "name": "DARC",
+        "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/anstecknadel-nur-auf-anfrage/",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-11-25",
+      "wichtigkeit": 3,
+      "region": "DL",
+      "tags": [
+        "DARC",
+        "Mitgliedschaft Pro"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W48-004",
+      "typ": "artikel",
+      "rubrik": "verband",
+      "titel": "DARC-Distrikt Köln-Aachen (G) wird kommissarisch von DO1BEN geleitet",
+      "zusammenfassung": "Der bisherige Distriktsvorsitzende Georg Westbeld, DL3YAT, wurde am 14. November in Baunatal in den DARC-Vorstand gewählt. Ben Joerdens, DO1BEN, leitet den Distrikt G deshalb kommissarisch. Dr. Kai Hübener, DL3HAH, bleibt stellvertretender Vorsitzender, bis im Frühjahr 2027 neu gewählt wird.",
+      "quelle": {
+        "name": "DARC",
+        "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/distriktsvorstand-g-neu-aufgestellt/",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-11-23",
+      "wichtigkeit": 3,
+      "region": "DL",
+      "tags": [
+        "DARC",
+        "Distrikt G",
+        "Vorstand"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W48-005",
+      "typ": "artikel",
+      "rubrik": "contest",
+      "titel": "WAE-RTTY 2026: 1414 Logs aus 93 Ländern eingegangen",
+      "zusammenfassung": "Nach Ende des Logupload-Zeitraums liegen dem DARC-Contestreferat 1414 Logs aus 93 Ländern vor. Sie dokumentieren 371 682 QSOs und 214 374 ausgetauschte QTCs. Aus Deutschland kamen bisher 330 Logs, die meisten aus den Distrikten C (41), N (27) und F (26).",
+      "quelle": {
+        "name": "DARC",
+        "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/der-logupload-zum-wae-rtty-contest-2026-ist-beendet/",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-11-23",
+      "wichtigkeit": 3,
+      "region": "DL",
+      "tags": [
+        "WAE",
+        "RTTY",
+        "Contest"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W48-006",
+      "typ": "artikel",
+      "rubrik": "technik",
+      "titel": "LinHT überträgt IP-Daten per Funk mit dem Protokoll FART",
+      "zusammenfassung": "Das Linux-basierte SDR-Handfunkgerät LinHT dient als Plattform für Versuche mit paketorientierter Datenübertragung. Das neue Protokoll „Fast Amateur Radio Transport“ (FART) überträgt TCP/IP-Daten, das Gerät erscheint am Laptop wie ein USB-Netzwerkadapter. Laut Hackaday nutzt der Entwickler Vlastimil Slinták dafür den SX1255 im LinHT und das 70-cm-Band.",
+      "quelle": {
+        "name": "DARC",
+        "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/linht-ip-datenuebertragung-ueber-amateurfunk-mit-linux-handfunkgeraet-getestet/",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-11-28",
+      "wichtigkeit": 2,
+      "region": "INT",
+      "tags": [
+        "LinHT",
+        "M17",
+        "IP-Datenübertragung",
+        "SDR"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W48-007",
+      "typ": "artikel",
+      "rubrik": "ausbreitung",
+      "titel": "Funkwetter: überwiegend offene Bänder, keine größeren Störungen in Sicht",
+      "zusammenfassung": "Das DARC-HF-Referat erwartet, dass die Kurzwellenbänder überwiegend offen bleiben und größere geomagnetische Störungen ausbleiben. Besonders auf 15m, 20m, 40m und 80m bestehen demnach gute DX-Chancen. Die Sonnenaktivität blieb zuletzt moderat mit mehreren kleineren C-Flares.",
+      "quelle": {
+        "name": "DARC",
+        "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/gute-dx-chancen-trotz-leicht-wechselhafter-bedingungen/",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-11-28",
+      "wichtigkeit": 2,
+      "region": "INT",
+      "tags": [
+        "Funkwetter",
+        "Kurzwelle",
+        "DX"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W48-008",
+      "typ": "artikel",
+      "rubrik": "ausbreitung",
+      "titel": "NOAA-Sonde SOLAR-1 liefert Daten zum Weltraumwetter",
+      "zusammenfassung": "Mit SOLAR-1 betreibt die NOAA erstmals einen Satelliten, der ausschließlich der operativen Beobachtung des Weltraumwetters dient. Die Sonde liefert seit knapp sechs Monaten rund um die Uhr Daten zu Sonnenwind, Magnetfeldern und koronalen Massenauswürfen. Das soll die Vorhersage solarer Ereignisse verbessern, auf die auch Funkamateure angewiesen sind.",
+      "quelle": {
+        "name": "DARC",
+        "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/solar-1-liefert-wertvolle-daten-fuer-funkamateure/",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-11-28",
+      "wichtigkeit": 3,
+      "region": "INT",
+      "tags": [
+        "NOAA",
+        "SOLAR-1",
+        "Weltraumwetter"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W48-009",
+      "typ": "termin",
+      "rubrik": "contest",
+      "titel": "Conteste der kommenden Woche: ARRL 160 m, FT-Challenge und Brandenburg-Berlin",
+      "zusammenfassung": "Der Deutschland-Rundspruch nennt für die Woche ab 30. November den ARRL 160 m Contest vom 4. bis 6. Dezember und die FT-Challenge am 5. und 6. Dezember. Am 6. Dezember folgt der Brandenburg-Berlin Contest, am 8. Dezember der DARC CW-Ausbildungscontest. Die Ausschreibungen stehen auf der Webseite des DARC-Contestreferats.",
+      "quelle": {
+        "name": "DARC Deutschland-Rundspruch",
+        "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/deutschland-rundspruch-472026-48-kw/",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-11-26",
+      "wichtigkeit": 2,
+      "region": "DL",
+      "tags": [
+        "Contest",
+        "ARRL 160m",
+        "FT-Challenge"
+      ],
+      "termin": {
+        "beginn": "2026-12-04T00:00:00Z",
+        "ende": "2026-12-06T23:59:00Z",
+        "rufzeichen": [],
+        "baender": [
+          "160m"
+        ],
+        "betriebsarten": []
+      },
+      "video": null
+    },
+    {
+      "id": "2026-W48-010",
+      "typ": "artikel",
+      "rubrik": "contest",
+      "titel": "HamSCI lädt im Dezember zur Meteor-Scatter-QSO-Party ein",
+      "zusammenfassung": "HamSCI veranstaltet vom 13. bis 15. Dezember während des Geminiden-Meteorschauers eine Meteor-Scatter-QSO-Party. Gearbeitet wird auf 6m und 10m in der digitalen Betriebsart MSK144. Für Einsteiger gibt es eine Anleitung und Betriebsrichtlinien, Mitschnitte der Decodierungen können hochgeladen werden.",
+      "quelle": {
+        "name": "HamSCI",
+        "url": "https://www.hamsci.org/msqp",
+        "sprache": "en"
+      },
+      "veroeffentlicht": "2026-11-26",
+      "wichtigkeit": 2,
+      "region": "INT",
+      "tags": [
+        "HamSCI",
+        "Meteor Scatter",
+        "MSK144",
+        "Geminiden"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W48-011",
+      "typ": "artikel",
+      "rubrik": "veranstaltung",
+      "titel": "US-Amateurfunkprüfung beim 40C3 in Hamburg am 27. Dezember",
+      "zusammenfassung": "Beim 40. Chaos Communication Congress findet am 27. Dezember um 19 Uhr bei Attraktor e.V. in Hamburg-Altona eine Vor-Ort-Prüfung für die US-Amateurfunklizenz statt. Nötig sind eine FRN der FCC, eine US-Adresse für Briefe, 15 US-Dollar und ein Lichtbildausweis. Spontane Teilnahme ist möglich, die Organisatoren bitten aber um Voranmeldung.",
+      "quelle": {
+        "name": "ARRL VE Group DL Nord",
+        "url": "https://www.ham-exam.org",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-11-26",
+      "wichtigkeit": 3,
+      "region": "DL",
+      "tags": [
+        "Prüfung",
+        "US-Lizenz",
+        "40C3",
+        "Hamburg"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W48-012",
+      "typ": "artikel",
+      "rubrik": "contest",
+      "titel": "CQ WW DX CW am Wochenende: Auch DXpeditionen sind aktiv",
+      "zusammenfassung": "Am 28. und 29. November lief der CQ WW DX CW Contest, einer der größten DX-Contests des Jahres. Laut DX-World lohnt sich ein Blick aufs Band auch für Nichtteilnehmer, weil viele DX-Stationen aktiv sind. Wer teilnimmt, kann seine Aktivität in die ADXO-Liste melden.",
+      "quelle": {
+        "name": "DX-World",
+        "url": "https://www.dx-world.net/cqww-cw-contest/",
+        "sprache": "en"
+      },
+      "veroeffentlicht": "2026-11-27",
+      "wichtigkeit": 2,
+      "region": "INT",
+      "tags": [
+        "CQ WW",
+        "CW",
+        "Contest"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W48-013",
+      "typ": "artikel",
+      "rubrik": "dx",
+      "titel": "HB0DX aus Liechtenstein im CQ WW DX CW mit deutschem Team",
+      "zusammenfassung": "Ein Team aus DD1MAT, DK6WL, DL2JRM, S50X, S53Z und S57WX nahm als HB0DX am CQ WW DX CW Contest teil. Einige Operateure waren schon vorher als HB0/Heimatrufzeichen QRV. QSL läuft über LoTW.",
+      "quelle": {
+        "name": "DX-World",
+        "url": "https://www.dx-world.net/hb0dx-liechtenstein/",
+        "sprache": "en"
+      },
+      "veroeffentlicht": "2026-11-26",
+      "wichtigkeit": 3,
+      "region": "DACH",
+      "tags": [
+        "HB0DX",
+        "Liechtenstein",
+        "CQ WW"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W48-014",
+      "typ": "artikel",
+      "rubrik": "dx",
+      "titel": "A35TV: DXpedition auf Tonga hat die Stationen aufgebaut",
+      "zusammenfassung": "Die Gruppe um VK3YP ist auf Tonga angekommen und betreibt eine 40m-Vertikal am Meer, 30m soll bald folgen. Als Nächstes sind ein Hexbeam für 20m bis 10m und weitere Antennen geplant. Laut NG3K läuft die Aktivität vom 28. November bis 4. Dezember auf 160m bis 6m in FT8, CW und SSB, QSL über Club Log OQRS.",
+      "quelle": {
+        "name": "DX-World",
+        "url": "https://www.dx-world.net/a35tv-tonga/",
+        "sprache": "en"
+      },
+      "veroeffentlicht": "2026-11-28",
+      "wichtigkeit": 2,
+      "region": "INT",
+      "tags": [
+        "A35TV",
+        "Tonga",
+        "DXpedition"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W48-015",
+      "typ": "artikel",
+      "rubrik": "dx",
+      "titel": "VP2V/WE9G funkt vom 29. November bis 7. Dezember von den Britischen Jungferninseln",
+      "zusammenfassung": "Rikk, WE9G, ist erneut von Tortola als VP2V/WE9G aktiv, diesmal vom 29. November bis 7. Dezember 2026. Er arbeitet als SO3R auf 160m bis 6m. Die Logs gehen zu Club Log, QRZ Logbook und LoTW, QSL direkt an das Heimatrufzeichen.",
+      "quelle": {
+        "name": "DX-World",
+        "url": "https://www.dx-world.net/vp2v-we9g-british-virgin-islands/",
+        "sprache": "en"
+      },
+      "veroeffentlicht": "2026-11-28",
+      "wichtigkeit": 3,
+      "region": "INT",
+      "tags": [
+        "VP2V",
+        "Britische Jungferninseln",
+        "DXpedition"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W48-016",
+      "typ": "artikel",
+      "rubrik": "dx",
+      "titel": "D44MM: Urlaubsbetrieb von Sal auf den Kapverden bis 1. Dezember",
+      "zusammenfassung": "Pasi, OH1MM, ist noch bis zum 1. Dezember als D44MM von der Insel Sal aktiv. Er arbeitet mit tragbarer Ausrüstung (10 W und Drahtantennen) und will einige WWFF-, POTA- und SOTA-Referenzen aktivieren. Möglicherweise ist er auch im CQ WW CW zu hören, QSL über LoTW.",
+      "quelle": {
+        "name": "DX-World",
+        "url": "https://www.dx-world.net/d44mm-cape-verde/",
+        "sprache": "en"
+      },
+      "veroeffentlicht": "2026-11-27",
+      "wichtigkeit": 3,
+      "region": "INT",
+      "tags": [
+        "D44MM",
+        "Kapverden",
+        "POTA",
+        "SOTA"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W48-017",
+      "typ": "termin",
+      "rubrik": "dx",
+      "titel": "XR0Z von der Juan-Fernández-Insel Alexander Selkirk ab 5. Dezember",
+      "zusammenfassung": "CE3VTZ und XQ7I planen laut NG3K vom 5. bis 15. Dezember eine Aktivität als XR0Z von Alexander Selkirk (IOTA SA-101). Genannt sind 160m bis 6m in CW, SSB und FT8, QSL über M0URX. Die Termine sind laut NG3K geschätzt.",
+      "quelle": {
+        "name": "XR0Z",
+        "url": "https://www.xr0z.net/",
+        "sprache": "en"
+      },
+      "veroeffentlicht": null,
+      "wichtigkeit": 2,
+      "region": "INT",
+      "tags": [
+        "XR0Z",
+        "Juan Fernández",
+        "IOTA",
+        "DXpedition"
+      ],
+      "termin": {
+        "beginn": "2026-12-05T00:00:00Z",
+        "ende": "2026-12-15T23:59:00Z",
+        "rufzeichen": [
+          "XR0Z"
+        ],
+        "baender": [],
+        "betriebsarten": [
+          "CW",
+          "SSB",
+          "FT8"
+        ]
+      },
+      "video": null
+    },
+    {
+      "id": "2026-W48-018",
+      "typ": "artikel",
+      "rubrik": "dx",
+      "titel": "XM9M erinnert am 12. Dezember an Marconis erste Transatlantik-Verbindung",
+      "zusammenfassung": "Am 12. Dezember 1901 hörten Marconi und Kemp am Signal Hill in Neufundland drei Punkte aus Poldhu in Cornwall, den Buchstaben S. Zum 125. Jahrestag ist die Station XM9M an diesem Ort auf Sendung. Weitere Angaben zu Bändern und Betriebsarten nennt der Auszug nicht.",
+      "quelle": {
+        "name": "DX-World",
+        "url": "https://www.dx-world.net/xm9m-125th-anniversary-of-marconis-first-transatlantic-radio-communication/",
+        "sprache": "en"
+      },
+      "veroeffentlicht": "2026-11-25",
+      "wichtigkeit": 3,
+      "region": "INT",
+      "tags": [
+        "XM9M",
+        "Marconi",
+        "Jubiläum",
+        "Sonderstation"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W48-019",
+      "typ": "termin",
+      "rubrik": "veranstaltung",
+      "titel": "Antimatter Award: CERN-Klub F6KAR funkt vom 4. bis 13. Dezember",
+      "zusammenfassung": "Der CERN Amateur Radio Club F6KAR veranstaltet vom 4. Dezember, 12:00 UTC, bis 13. Dezember, 23:59 UTC, eine Aktivität zur Feier der Antimaterieforschung. Sonderstationen und die Joker-Station F6KAR sind auf allen Amateurfunkbändern in CW, SSB und FT8 aktiv. Teilnehmen können weltweit alle Funkamateure und SWLs.",
+      "quelle": {
+        "name": "FUNKAMATEUR",
+        "url": "https://www.funkamateur.de/nachrichtendetails/items/antimatter-award-2026.html",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-11-27",
+      "wichtigkeit": 3,
+      "region": "INT",
+      "tags": [
+        "Antimatter Award",
+        "F6KAR",
+        "CERN",
+        "Diplom"
+      ],
+      "termin": {
+        "beginn": "2026-12-04T12:00:00Z",
+        "ende": "2026-12-13T23:59:00Z",
+        "rufzeichen": [
+          "F6KAR"
+        ],
+        "baender": [],
+        "betriebsarten": [
+          "CW",
+          "SSB",
+          "FT8"
+        ]
+      },
+      "video": null
+    },
+    {
+      "id": "2026-W48-020",
+      "typ": "artikel",
+      "rubrik": "technik",
+      "titel": "„Gruß an Bord“ sendet am 24. Dezember wieder auf Kurzwelle",
+      "zusammenfassung": "NDR Info Radio sendet am 24. Dezember von 18:00 bis 21:00 UTC die Grüße an Seeleute auf Kurzwelle und hat dafür Sender auf mehreren Kontinenten gemietet. Die Frequenzen sind 15,770 MHz (Atlantik Nordwest), 13,830 MHz (Atlantik Süd), 6,040 MHz (Atlantik Nordost), 9,490 MHz (Indischer Ozean), 11,650 MHz (Atlantik/Indischer Ozean/Südafrika) und 6,080 MHz (Europa).",
+      "quelle": {
+        "name": "FUNKAMATEUR",
+        "url": "https://www.funkamateur.de/nachrichtendetails/items/GaB2026.html",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-11-28",
+      "wichtigkeit": 3,
+      "region": "DL",
+      "tags": [
+        "Kurzwelle",
+        "Rundfunk",
+        "Gruß an Bord"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W48-021",
+      "typ": "artikel",
+      "rubrik": "satellit",
+      "titel": "IARU schließt Frequenzkoordination für sieben weitere Amateurfunksatelliten ab",
+      "zusammenfassung": "Laut AMSAT News Service hat die IARU im November die Koordination für sieben geplante Amateurfunk-Satelliten abgeschlossen. Dazu gehören der kanadische CubeSat MANTIS (436,830 MHz, Start 2027 geplant), BAMA-2 der University of Alabama (437,460 MHz) und das 1U-Projekt SCALAR der Washington University in St. Louis. Die übrigen Missionen nennt das Bulletin ANS-333 vom 29. November.",
+      "quelle": {
+        "name": "AMSAT-NA",
+        "url": "https://www.amsat.org/ans-333-amsat-news-service-weekly-bulletins/",
+        "sprache": "en"
+      },
+      "veroeffentlicht": "2026-11-29",
+      "wichtigkeit": 2,
+      "region": "INT",
+      "tags": [
+        "IARU",
+        "CubeSat",
+        "AMSAT",
+        "ANS"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W48-022",
+      "typ": "artikel",
+      "rubrik": "regional",
+      "titel": "OV S54 Chemnitz-Süd: 13 Teilnehmer bestehen die Amateurfunkprüfung",
+      "zusammenfassung": "Alle 13 Teilnehmer des Ausbildungslehrgangs des OV S54 Chemnitz-Süd haben am 18. November bei der Bundesnetzagentur in Erfurt die Prüfung im ersten Versuch bestanden. Es waren vier Klasse-E- und neun Klasse-A-Lizenzen. Der Lehrgang lief seit Januar 2026 im wöchentlichen Turnus.",
+      "quelle": {
+        "name": "DARC Distrikt Sachsen",
+        "url": "https://www.darc.de/der-club/distrikte/s/aktuell/detailansicht/news/erfolgreiche-pruefungen/",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-11-25",
+      "wichtigkeit": 3,
+      "region": "S",
+      "tags": [
+        "Sachsen",
+        "Chemnitz",
+        "Ausbildung",
+        "Prüfung"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W48-023",
+      "typ": "artikel",
+      "rubrik": "contest",
+      "titel": "USKA-Weihnachtscontest: FT4 auf 40m und 80m zugelassen",
+      "zusammenfassung": "Beim USKA-Weihnachtscontest gibt es an beiden Contest-Samstagen eine Stunde digitalen Betrieb, FT4 ist auf 40m und 80m zugelassen. Der Austausch der Kantonskürzel läuft mit der neuen Software WSJT-SWISS 3.x. Auch Stationen mit Rufzeichen HB3 können damit teilnehmen.",
+      "quelle": {
+        "name": "USKA",
+        "url": "https://uska.ch/de/ft8-und-ft4-im-weihnachtscontest/",
+        "sprache": "de"
+      },
+      "veroeffentlicht": null,
+      "wichtigkeit": 3,
+      "region": "DACH",
+      "tags": [
+        "USKA",
+        "Weihnachtscontest",
+        "FT4"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W48-024",
+      "typ": "artikel",
+      "rubrik": "technik",
+      "titel": "ESP32-C5-Touchscreen-Board als eigenständiger KiwiSDR- und Web888-Empfänger",
+      "zusammenfassung": "Petr Novák, OK1IBM, hat auf dem Waveshare-Board ESP32-C5-Touch-LCD-2.8 (rund 26 US-Dollar) einen Empfänger für KiwiSDR und Web888 gebaut. Das Board bringt Display, Audio-Codec, Verstärker und Lautsprecher mit, die Verbindung zu öffentlichen oder privaten Servern läuft per WLAN. Eigene HF-Hardware ist nicht nötig.",
+      "quelle": {
+        "name": "RTL-SDR Blog",
+        "url": "https://www.rtl-sdr.com/turning-a-26-esp32-c5-touchscreen-board-into-a-standalone-kiwisdr-and-web888-receiver/",
+        "sprache": "en"
+      },
+      "veroeffentlicht": "2026-11-27",
+      "wichtigkeit": 3,
+      "region": "INT",
+      "tags": [
+        "KiwiSDR",
+        "ESP32",
+        "SDR"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W48-025",
+      "typ": "artikel",
+      "rubrik": "technik",
+      "titel": "Ground Station dekodiert jetzt auch ADS-B, Radiosonden, Meshtastic und APRS",
+      "zusammenfassung": "Die quelloffene, browserbasierte Plattform Ground Station für Satellitenvorhersage, SDR-Empfang und Rotorsteuerung hat neue Funktionen bekommen. Dazu zählen laut Entwickler Efstratios Goudelis LoRa-Empfang mit Meshtastic-Dekodierung, ADS-B-Flugzeugverfolgung, Radiosonden und APRS. Die Software läuft über eine einzige Weboberfläche.",
+      "quelle": {
+        "name": "RTL-SDR Blog",
+        "url": "https://www.rtl-sdr.com/ground-station-update-now-decodes-ads-b-radiosondes-meshtastic-and-aprs/",
+        "sprache": "en"
+      },
+      "veroeffentlicht": "2026-11-27",
+      "wichtigkeit": 3,
+      "region": "INT",
+      "tags": [
+        "SDR",
+        "APRS",
+        "Meshtastic",
+        "Satelliten"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W48-026",
+      "typ": "artikel",
+      "rubrik": "technik",
+      "titel": "Espressif-Chips als Analogfunkgeräte für AM, FM und SSB",
+      "zusammenfassung": "Seit Espressif die versteckte SDR-Funktion in der Funkeinheit seiner Mikrocontroller zugänglich gemacht hat, entstehen viele Projekte für Empfang und Senden. Der Entwickler Kaboom748 bietet fertige Software für die klassischen analogen Betriebsarten AM, FM und SSB. Sie läuft auch auf dem älteren ESP8266.",
+      "quelle": {
+        "name": "Hackaday",
+        "url": "https://hackaday.com/2026/11/23/esp-microcontrollers-as-analog-radios/",
+        "sprache": "en"
+      },
+      "veroeffentlicht": "2026-11-24",
+      "wichtigkeit": 3,
+      "region": "INT",
+      "tags": [
+        "ESP32",
+        "SDR",
+        "Selbstbau"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W48-027",
+      "typ": "video",
+      "rubrik": "technik",
+      "titel": "Custom-Firmware von SQ9PD ergänzt den Yaesu FTX-1 um SWR-Scan",
+      "zusammenfassung": "Laut Videobeschreibung bringt die erste Custom-Firmware für einen japanischen Transceiver, entwickelt von SQ9PD, dem FTX-1 einen grafischen SWR-Scan auf dem Display und 20 frei belegbare Touchbuttons auf vier Seiten. Das Video zeigt die Installation samt Backup und rechtlichen Hinweisen.",
+      "quelle": {
+        "name": "Funkwelle",
+        "url": "https://www.youtube.com/watch?v=n1bqXtm_jfA",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-11-27",
+      "wichtigkeit": 3,
+      "region": "DL",
+      "tags": [
+        "Yaesu FTX-1",
+        "Firmware",
+        "SWR"
+      ],
+      "termin": null,
+      "video": {
+        "kanal": "Funkwelle",
+        "video_id": "n1bqXtm_jfA",
+        "dauer": null,
+        "nur_beschreibung": true
+      }
+    },
+    {
+      "id": "2026-W48-028",
+      "typ": "video",
+      "rubrik": "technik",
+      "titel": "Weltempfänger ESP138D dekodiert FT8 ohne Computer",
+      "zusammenfassung": "Laut Videobeschreibung wird der Weltempfänger ESP138D getestet, der den UKW-Chip TEF6686 mit dem SI4732 für SSB, AM, CB-Funk-Kanalmodus und FT8 kombiniert. Das Video enthält einen Empfangsvergleich und die FT8-Dekodierung am Gerät.",
+      "quelle": {
+        "name": "Funkwelle",
+        "url": "https://www.youtube.com/watch?v=XeyzMrgvlkQ",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-11-24",
+      "wichtigkeit": 3,
+      "region": "DL",
+      "tags": [
+        "Weltempfänger",
+        "FT8",
+        "SDR"
+      ],
+      "termin": null,
+      "video": {
+        "kanal": "Funkwelle",
+        "video_id": "XeyzMrgvlkQ",
+        "dauer": null,
+        "nur_beschreibung": true
+      }
+    },
+    {
+      "id": "2026-W48-029",
+      "typ": "video",
+      "rubrik": "technik",
+      "titel": "Zahlensender: Warum Spionagefunk auf Kurzwelle bis heute läuft",
+      "zusammenfassung": "Laut Videobeschreibung erklärt der Kanal, warum Nachrichtendienste weiter Zahlensender auf Kurzwelle betreiben: Die Signale reichen ohne Infrastruktur weit, und wer nur zuhört, hinterlässt keine Spur. Im Praxisteil wird ein Wort von Hand mit einem Einmalschlüssel verschlüsselt.",
+      "quelle": {
+        "name": "DL2YMR",
+        "url": "https://www.youtube.com/watch?v=nhRgfjvCm80",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-11-27",
+      "wichtigkeit": 3,
+      "region": "DL",
+      "tags": [
+        "Zahlensender",
+        "Kurzwelle",
+        "One-Time-Pad"
+      ],
+      "termin": null,
+      "video": {
+        "kanal": "DL2YMR",
+        "video_id": "nhRgfjvCm80",
+        "dauer": null,
+        "nur_beschreibung": true
+      }
+    },
+    {
+      "id": "2026-W48-030",
+      "typ": "video",
+      "rubrik": "technik",
+      "titel": "Open-Source-Firmware für Xiegu X6100/X6200 und Baofeng-Geräte",
+      "zusammenfassung": "Laut Videobeschreibung geht es um Firmware-Updates, mit denen sich auf dem Xiegu X6100 oder X6200 Betriebsarten wie FT8, FT4, WSPR und JS8Call nutzen lassen. Außerdem werden Entwicklungen für Baofeng-Geräte vorgestellt.",
+      "quelle": {
+        "name": "Ham Radio Crash Course",
+        "url": "https://www.youtube.com/watch?v=2LpxZfmmqO4",
+        "sprache": "en"
+      },
+      "veroeffentlicht": "2026-11-29",
+      "wichtigkeit": 3,
+      "region": "INT",
+      "tags": [
+        "Firmware",
+        "Xiegu",
+        "Baofeng",
+        "FT8"
+      ],
+      "termin": null,
+      "video": {
+        "kanal": "Ham Radio Crash Course",
+        "video_id": "2LpxZfmmqO4",
+        "dauer": null,
+        "nur_beschreibung": true
+      }
+    },
+    {
+      "id": "2026-W48-031",
+      "typ": "video",
+      "rubrik": "technik",
+      "titel": "Xiegu G7250 mit wfview fernsteuern",
+      "zusammenfassung": "Laut Videobeschreibung wird gezeigt, wie sich der SDR-Transceiver Xiegu G7250 mit der Software wfview unter macOS, Linux oder Windows fernsteuern lässt. Die Beschreibung nennt das Vorgehen einfach und unkompliziert.",
+      "quelle": {
+        "name": "AlpineRadioWaves (AH6UN/OE4JHW)",
+        "url": "https://www.youtube.com/watch?v=EFZReLn3vb4",
+        "sprache": "en"
+      },
+      "veroeffentlicht": "2026-11-24",
+      "wichtigkeit": 3,
+      "region": "INT",
+      "tags": [
+        "Xiegu",
+        "wfview",
+        "Fernsteuerung"
+      ],
+      "termin": null,
+      "video": {
+        "kanal": "AlpineRadioWaves (AH6UN/OE4JHW)",
+        "video_id": "EFZReLn3vb4",
+        "dauer": null,
+        "nur_beschreibung": true
+      }
+    }
+  ]
+}
