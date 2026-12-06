@@ -1,0 +1,875 @@
+{
+  "kw": "2026-W49",
+  "zeitraum": {
+    "von": "2026-11-30",
+    "bis": "2026-12-06"
+  },
+  "erstellt": "2026-12-06T06:07:56+01:00",
+  "ueberblick": "Die ITU-Vollversammlung hat Doreen Bogdan-Martin, KD2JTX, für eine zweite Amtszeit als Generalsekretärin gewählt. Das Goethe-Gymnasium Emmendingen führte einen Schulkontakt mit der Antarktis über QO-100 durch und bereitet für die Woche vom 14. bis 18. Dezember einen ARISS-Kontakt vor. Der DARC berichtet über einen erneuten Anlauf, die Morsetelegraphie als immaterielles Kulturerbe der UNESCO anzuerkennen. Für Dezember sind unter anderem der ARRL 10 m Contest, die Geminiden-Meteorschauer und die Sonderstationen zum YOTA-Monat angekündigt; DXpeditionen laufen aus Französisch-Guayana, von Nauru und den Falklandinseln.",
+  "ausbreitung": "Laut DARC-Funkwetter vom 5. Dezember blieb die Sonnenaktivität in der Woche niedrig bis sehr niedrig; der solare 10,7-cm-Fluss lag am 4. Dezember bei rund 127. Ein schneller Sonnenwind aus einem koronalen Loch (450 bis 600 km/s) erreichte die Erde, bislang wurde Kp 3+ erreicht, für die folgenden 48 Stunden sind ruhige bis aktive Bedingungen (Kp 2 bis 4) mit möglichen G1-Phasen vorhergesagt. NOAA/SWPC gibt 85 % Wahrscheinlichkeit für weitere C-Flares und 20 % für einen M-Flare an. Das DARC-HF-Referat erwartet für den Dezember überdurchschnittlich gute KW-Bedingungen.",
+  "meldungen": [
+    {
+      "id": "2026-W49-001",
+      "typ": "artikel",
+      "rubrik": "regulatorik",
+      "titel": "Doreen Bogdan-Martin, KD2JTX, bleibt ITU-Generalsekretärin",
+      "zusammenfassung": "Die ITU-Vollversammlung in Doha hat Doreen Bogdan-Martin, KD2JTX, mit 164 von 173 Stimmen für weitere vier Jahre zur Generalsekretärin gewählt. Die Wahl fand zwischen dem 9. und 27. November statt. Bogdan-Martin ist seit 2015 Funkamateurin; ARRL und IARU gratulierten und verweisen auf die Bedeutung der ITU für den Schutz der Amateurfunkfrequenzen.",
+      "quelle": {
+        "name": "DARC",
+        "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/doreen-bogdan-martin-kd2jtx-als-itu-generalsekretaerin-wiedergewaehlt/",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-12-01",
+      "wichtigkeit": 1,
+      "region": "INT",
+      "tags": [
+        "ITU",
+        "IARU",
+        "Frequenzen"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W49-002",
+      "typ": "termin",
+      "rubrik": "satellit",
+      "titel": "Schulkontakte aus Emmendingen: Antarktis per QO-100, ISS-Kontakt im Dezember geplant",
+      "zusammenfassung": "Am 24. November sprachen Schüler des Goethe-Gymnasiums Emmendingen über den QO-100-Schmalbandtransponder mit der Neumayer-Station III in der Antarktis; DK8GL und DD1US betreuten den Kontakt mit einer portablen Station. Für die Woche vom 14. bis 18. Dezember ist ein ARISS-Kontakt mit der ISS auf 2m geplant, dazu ein HamTV-Videodownlink auf 2395 MHz. Der Downlink auf 145,800 MHz (FM) soll freigehalten werden; Datum und Uhrzeit folgen auf der Webseite von DD1US.",
+      "quelle": {
+        "name": "DD1US (laut Deutschland-Rundspruch)",
+        "url": "https://www.dd1us.de",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-12-03",
+      "wichtigkeit": 1,
+      "region": "DL",
+      "tags": [
+        "ARISS",
+        "QO-100",
+        "Schulkontakt",
+        "HamTV"
+      ],
+      "termin": {
+        "beginn": "2026-12-14T00:00:00Z",
+        "ende": "2026-12-18T23:59:00Z",
+        "rufzeichen": [
+          "DD1US",
+          "DK8GL"
+        ],
+        "baender": [
+          "2m"
+        ],
+        "betriebsarten": [
+          "FM"
+        ]
+      },
+      "video": null
+    },
+    {
+      "id": "2026-W49-003",
+      "typ": "artikel",
+      "rubrik": "dx",
+      "titel": "3Y0L: Peter-I-Expedition mit 19 Operateuren im Februar 2027",
+      "zusammenfassung": "NG3K führt für Februar 2027 eine Aktivität von Peter I unter 3Y0L auf. Beteiligt sind laut Eintrag 19 Operateure, die rund zwei Wochen funken wollen. Genaue Bänder und Betriebsarten nennt der Eintrag nicht; als QSL-Weg ist LoTW angegeben.",
+      "quelle": {
+        "name": "NG3K Announced DX Operations",
+        "url": "https://3y0l.com/",
+        "sprache": "en"
+      },
+      "veroeffentlicht": null,
+      "wichtigkeit": 1,
+      "region": "INT",
+      "tags": [
+        "3Y0L",
+        "Peter I",
+        "DXpedition"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W49-004",
+      "typ": "artikel",
+      "rubrik": "verband",
+      "titel": "Erneuter Anlauf für UNESCO-Anerkennung der Morsetelegraphie",
+      "zusammenfassung": "Laut DARC-Meldung nach Amateur Radio Newsline hat der IARU-Verwaltungsrat eine seit Längerem laufende Kampagne wieder aufgenommen. Ziel ist, den Morsecode von der UNESCO als immaterielles Kulturerbe anerkennen zu lassen.",
+      "quelle": {
+        "name": "DARC",
+        "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/kampagne-fuer-die-anerkennung-der-morsetelegraphie-als-immaterielles-kulturerbe/",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-12-05",
+      "wichtigkeit": 2,
+      "region": "INT",
+      "tags": [
+        "Morsen",
+        "UNESCO",
+        "IARU"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W49-005",
+      "typ": "termin",
+      "rubrik": "contest",
+      "titel": "Conteste ab 8. Dezember: CW-Ausbildungscontest, ARRL 10 m und Naval Contest",
+      "zusammenfassung": "Der Deutschland-Rundspruch nennt für die kommende Woche den DARC CW-Ausbildungscontest am 8. Dezember sowie am 12. und 13. Dezember den ARRL 10 m Contest und den International Naval Contest. Die Ausschreibungen stehen auf der Webseite des DARC-Contestreferats.",
+      "quelle": {
+        "name": "DARC Deutschland-Rundspruch",
+        "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/deutschland-rundspruch-482026-49-kw/",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-12-03",
+      "wichtigkeit": 2,
+      "region": "DL",
+      "tags": [
+        "Contest",
+        "ARRL 10m",
+        "CW-Ausbildungscontest"
+      ],
+      "termin": {
+        "beginn": "2026-12-08T00:00:00Z",
+        "ende": "2026-12-13T23:59:00Z",
+        "rufzeichen": [],
+        "baender": [
+          "10m"
+        ],
+        "betriebsarten": []
+      },
+      "video": null
+    },
+    {
+      "id": "2026-W49-006",
+      "typ": "termin",
+      "rubrik": "dx",
+      "titel": "FY/DK7PE: DK7PE funkt vom 7. bis 12. Dezember aus Französisch-Guayana",
+      "zusammenfassung": "Rudi, DK7PE, ist vom 7. bis 12. Dezember 2026 als FY/DK7PE aus Französisch-Guayana zu hören. Der Schwerpunkt liegt auf den tiefen Bändern, Betriebsart ist nur CW. QSL über das Heimatrufzeichen, direkt oder per Büro.",
+      "quelle": {
+        "name": "DX-World",
+        "url": "https://www.dx-world.net/fy-dk7pe-french-guiana/",
+        "sprache": "en"
+      },
+      "veroeffentlicht": "2026-12-05",
+      "wichtigkeit": 2,
+      "region": "DL",
+      "tags": [
+        "FY/DK7PE",
+        "Französisch-Guayana",
+        "CW"
+      ],
+      "termin": {
+        "beginn": "2026-12-07T00:00:00Z",
+        "ende": "2026-12-12T23:59:00Z",
+        "rufzeichen": [
+          "FY/DK7PE"
+        ],
+        "baender": [],
+        "betriebsarten": [
+          "CW"
+        ]
+      },
+      "video": null
+    },
+    {
+      "id": "2026-W49-007",
+      "typ": "termin",
+      "rubrik": "dx",
+      "titel": "C21GD: JM1GDA funkt vom 10. bis 16. Dezember von Nauru",
+      "zusammenfassung": "Laut NG3K ist JM1GDA vom 10. bis 16. Dezember 2026 als C21GD von Nauru aktiv. Genannt sind CW, SSB, FT8 und FT4 auf 80m bis 6m; QSL über LoTW oder Club Log OQRS.",
+      "quelle": {
+        "name": "NG3K Announced DX Operations",
+        "url": "https://www.qrz.com/db/C21GD",
+        "sprache": "en"
+      },
+      "veroeffentlicht": null,
+      "wichtigkeit": 2,
+      "region": "INT",
+      "tags": [
+        "C21GD",
+        "Nauru"
+      ],
+      "termin": {
+        "beginn": "2026-12-10T00:00:00Z",
+        "ende": "2026-12-16T23:59:00Z",
+        "rufzeichen": [
+          "C21GD"
+        ],
+        "baender": [],
+        "betriebsarten": [
+          "CW",
+          "SSB",
+          "FT8",
+          "FT4"
+        ]
+      },
+      "video": null
+    },
+    {
+      "id": "2026-W49-008",
+      "typ": "termin",
+      "rubrik": "dx",
+      "titel": "VP8THW: DL7HW funkt ab 12. Dezember von den Falklandinseln",
+      "zusammenfassung": "DL7HW ist laut NG3K vom 12. Dezember 2026 bis 2. Januar 2027 als VP8THW auf den Falklandinseln aktiv. Er nennt 40m, 20m, 17m, 15m, 12m und 10m mit Schwerpunkt auf 40m und 20m, Betriebsarten SSB und FT8. QSL über das Büro an DL7HW.",
+      "quelle": {
+        "name": "NG3K Announced DX Operations",
+        "url": "https://www.qrz.com/db/VP8THW",
+        "sprache": "en"
+      },
+      "veroeffentlicht": null,
+      "wichtigkeit": 2,
+      "region": "DL",
+      "tags": [
+        "VP8THW",
+        "Falklandinseln"
+      ],
+      "termin": {
+        "beginn": "2026-12-12T00:00:00Z",
+        "ende": "2027-01-02T23:59:00Z",
+        "rufzeichen": [
+          "VP8THW"
+        ],
+        "baender": [
+          "40m",
+          "20m",
+          "17m",
+          "15m",
+          "12m",
+          "10m"
+        ],
+        "betriebsarten": [
+          "SSB",
+          "FT8"
+        ]
+      },
+      "video": null
+    },
+    {
+      "id": "2026-W49-009",
+      "typ": "artikel",
+      "rubrik": "satellit",
+      "titel": "SO-131: FM-Repeater läuft seit drei Wochen, mittwochs Digitalbetrieb",
+      "zusammenfassung": "Der FM-Repeater des PocketQubes UNNE-1B, Spain-OSCAR 131, ist seit dem 13. November durchgehend in Betrieb (Uplink 145,925 MHz, Downlink 436,888 MHz, kein CTCSS-Ton). Bis 5. Dezember gingen 335 Empfangsberichte von 110 Stationen ein. AMSAT-EA reserviert jeden Mittwoch für digitale Betriebsarten; am 9. Dezember sind langsame Modi wie FT4, FT2 und JTTY vorgesehen.",
+      "quelle": {
+        "name": "AMSAT-NA (ANS-340)",
+        "url": "https://www.amsat.org/ans-340-amsat-news-service-weekly-bulletins/",
+        "sprache": "en"
+      },
+      "veroeffentlicht": "2026-12-06",
+      "wichtigkeit": 2,
+      "region": "INT",
+      "tags": [
+        "SO-131",
+        "UNNE-1B",
+        "AMSAT-EA",
+        "Satellit"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W49-010",
+      "typ": "artikel",
+      "rubrik": "technik",
+      "titel": "JTTY: neuer Digimode in WSJT-X 3.2.0-rc1 im Praxistest",
+      "zusammenfassung": "Die Entwickler um Joe Taylor haben in WSJT-X 3.2.0-rc1 den Digimode JTTY eingeführt, der RTTY-artige Tastaturkommunikation mit Schwachsignal-Codierung verbindet. Laut USKA-Bericht von HB9HGH dauert die Installation etwa fünf Minuten. Wer von einer älteren Version aktualisiert, muss im Frequenzfenster die Frequenztabelle zurücksetzen.",
+      "quelle": {
+        "name": "USKA",
+        "url": "https://uska.ch/de/jtty-neuer-digimode-von-joe-taylor-im-praxistest/",
+        "sprache": "de"
+      },
+      "veroeffentlicht": null,
+      "wichtigkeit": 2,
+      "region": "DACH",
+      "tags": [
+        "JTTY",
+        "WSJT-X",
+        "Digimode"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W49-011",
+      "typ": "artikel",
+      "rubrik": "ausbreitung",
+      "titel": "Funkwellenausbreitung im Dezember: weiterhin gute Kurzwellenbedingungen erwartet",
+      "zusammenfassung": "Das DARC-HF-Referat rechnet für Dezember mit überdurchschnittlich guten bis sehr guten KW-Bedingungen. Zyklus 25 liegt leicht hinter dem Maximum, die Sonnenaktivität bleibt laut NOAA-Prognose aber hoch. Auf 10m sind an guten Tagen Öffnungen nach Asien und Ozeanien möglich.",
+      "quelle": {
+        "name": "DARC",
+        "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/funkwellenausbreitung-im-dezember-2026/",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-12-01",
+      "wichtigkeit": 2,
+      "region": "DL",
+      "tags": [
+        "Ausbreitung",
+        "Prognose",
+        "Zyklus 25"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W49-012",
+      "typ": "artikel",
+      "rubrik": "dx",
+      "titel": "DL1SIM/6Y: zwei Monate Portabelbetrieb aus Jamaika",
+      "zusammenfassung": "Simon, DL1SIM, ist bis Ende Januar 2027 als DL1SIM/6Y aus Jamaika aktiv. Er funkt mit 20 W aus einem Xiegu G90 in SSB und FT8 auf 40m, 20m, 15m und 10m und plant mehrere POTA-Erstaktivierungen. Einen festen Zeitplan gibt es nicht.",
+      "quelle": {
+        "name": "Funkamateur",
+        "url": "https://www.funkamateur.de/nachrichtendetails/items/DL1SIM-6Y.html",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-12-03",
+      "wichtigkeit": 2,
+      "region": "DL",
+      "tags": [
+        "DL1SIM/6Y",
+        "Jamaika",
+        "POTA"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W49-013",
+      "typ": "artikel",
+      "rubrik": "dx",
+      "titel": "V51WH: DK2WH funkt ab Januar wieder aus Namibia",
+      "zusammenfassung": "Gunter, DK2WH, ist ab Anfang Januar bis zum 23. April 2027 erneut als V51WH aus Namibia aktiv. Er sendet von einer Farm bei Omaruru mit einer Optibeam 9-5 auf einem 15m-Mast und nennt 160m bis 6m einschließlich 60m.",
+      "quelle": {
+        "name": "DX-World",
+        "url": "https://www.dx-world.net/v51wh-v55y-namibia/",
+        "sprache": "en"
+      },
+      "veroeffentlicht": "2026-12-04",
+      "wichtigkeit": 2,
+      "region": "DL",
+      "tags": [
+        "V51WH",
+        "Namibia"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W49-014",
+      "typ": "artikel",
+      "rubrik": "dx",
+      "titel": "VP0SG: 16-köpfiges Team plant Südgeorgien im März 2027",
+      "zusammenfassung": "NG3K führt für 12. bis 26. März 2027 die Expedition VP0SG nach Südgeorgien auf, die Termine sind vorläufig. Zum Team gehören unter anderem DL3ON und OE7PGI. Geplant sind 160m bis 6m in CW, SSB und digitalen Modi sowie QO-100, mit sechs Stationen rund um die Uhr; QSL über M0OXO.",
+      "quelle": {
+        "name": "NG3K Announced DX Operations",
+        "url": "https://www.ardxpeditions.com/dxpeditions/vp0sg",
+        "sprache": "en"
+      },
+      "veroeffentlicht": null,
+      "wichtigkeit": 2,
+      "region": "INT",
+      "tags": [
+        "VP0SG",
+        "Südgeorgien",
+        "DXpedition"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W49-015",
+      "typ": "artikel",
+      "rubrik": "dx",
+      "titel": "6O6X: WiMo wird Hauptsponsor der Somaliland-Expedition",
+      "zusammenfassung": "Die Expedition 6O6X nennt WiMo als neuen Hauptsponsor. Laut NG3K ist die Aktivität für den 15. bis 27. Februar 2027 aus Berbera geplant; die QSL-Information steht noch aus.",
+      "quelle": {
+        "name": "DX-World",
+        "url": "https://www.dx-world.net/6o6x-somalia/",
+        "sprache": "en"
+      },
+      "veroeffentlicht": "2026-12-02",
+      "wichtigkeit": 2,
+      "region": "INT",
+      "tags": [
+        "6O6X",
+        "Somaliland",
+        "DXpedition"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W49-016",
+      "typ": "artikel",
+      "rubrik": "dx",
+      "titel": "T8KT: japanisches Team plant Palau im Februar 2027",
+      "zusammenfassung": "Ein Team aus zwölf japanischen Funkamateuren ist vom 10. bis 18. Februar 2027 als T8KT von Palau aktiv. Genannt sind 160m bis 6m in SSB, CW und digitalen Betriebsarten.",
+      "quelle": {
+        "name": "DX-World",
+        "url": "https://www.dx-world.net/t8kt-palau/",
+        "sprache": "en"
+      },
+      "veroeffentlicht": "2026-12-04",
+      "wichtigkeit": 3,
+      "region": "INT",
+      "tags": [
+        "T8KT",
+        "Palau"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W49-017",
+      "typ": "artikel",
+      "rubrik": "dx",
+      "titel": "VK2LHW: deutsches Team plant Lord Howe Island im Mai 2027",
+      "zusammenfassung": "Zehn Funkamateure um DL2AWG wollen vom 24. Mai bis 7. Juni 2027 als VK2LHW von Lord Howe Island funken. Geplant sind HF und 6m in SSB, CW und digitalen Modi mit vier Stationen rund um die Uhr. QSL über Club Log OQRS oder DL2AWG.",
+      "quelle": {
+        "name": "NG3K Announced DX Operations",
+        "url": "https://lhi-2027.topdx.de/",
+        "sprache": "en"
+      },
+      "veroeffentlicht": null,
+      "wichtigkeit": 3,
+      "region": "DL",
+      "tags": [
+        "VK2LHW",
+        "Lord Howe Island",
+        "DXpedition"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W49-018",
+      "typ": "artikel",
+      "rubrik": "dx",
+      "titel": "XJ1M: Sonderstation erinnert an Marconis Transatlantik-Signal von 1901",
+      "zusammenfassung": "Zum 125. Jahrestag des ersten Funksignals über den Atlantik ist die kanadische Sonderstation XJ1M vom 1. bis 31. Dezember 2026 auf Kurzwelle aktiv. Marconi empfing am 12. Dezember 1901 auf Signal Hill bei St. John's ein Signal aus Poldhu in Cornwall. Auch die Sonderstation XM9M ist im Dezember aktiv.",
+      "quelle": {
+        "name": "Funkamateur",
+        "url": "https://www.funkamateur.de/nachrichtendetails/items/XJ1M.html",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-12-02",
+      "wichtigkeit": 3,
+      "region": "INT",
+      "tags": [
+        "XJ1M",
+        "XM9M",
+        "Marconi",
+        "Sonderstation"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W49-019",
+      "typ": "artikel",
+      "rubrik": "veranstaltung",
+      "titel": "YOTA-Monat: Jugendstationen im Dezember weltweit aktiv",
+      "zusammenfassung": "Im Dezember sind weltweit Jugendliche mit Sonderrufzeichen auf den Bändern, erkennbar am Suffix YOTA für Youth on the Air. Alle Funkamateure sind aufgerufen, die Stationen zu rufen und mit den jungen Funkern zu sprechen.",
+      "quelle": {
+        "name": "Funkamateur",
+        "url": "https://www.funkamateur.de/nachrichtendetails/items/YOTA-Monat-Dezember-2026.html",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-12-01",
+      "wichtigkeit": 3,
+      "region": "INT",
+      "tags": [
+        "YOTA",
+        "Jugend",
+        "Sonderrufzeichen"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W49-020",
+      "typ": "artikel",
+      "rubrik": "technik",
+      "titel": "Geminiden: Meteor-Scatter-Funk vom 7. bis 17. Dezember",
+      "zusammenfassung": "Der Meteorstrom der Geminiden ist vom 7. bis 17. Dezember aktiv, das Maximum folgt in der Nacht vom 13. auf den 14. Dezember mit bis zu 100 sichtbaren Sternschnuppen pro Stunde. Laut Funkamateur sind die Geminiden für Meteor-Scatter-Verbindungen recht ergiebig, die theoretische Maximalentfernung von 2300 km wird aber selten erreicht.",
+      "quelle": {
+        "name": "Funkamateur",
+        "url": "https://www.funkamateur.de/nachrichtendetails/items/Geminiden-2026.html",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-12-05",
+      "wichtigkeit": 2,
+      "region": "DL",
+      "tags": [
+        "Meteor-Scatter",
+        "Geminiden"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W49-021",
+      "typ": "termin",
+      "rubrik": "veranstaltung",
+      "titel": "RSGB-Online-Vortrag zum Zeitzeichensender MSF am 7. Dezember",
+      "zusammenfassung": "Der britische Verband RSGB zeigt am Montag, 7. Dezember, ab 21 Uhr MEZ im Online-Seminar „Tonight@8“ einen Vortrag von Andrew Wilson, M6WSA, über den Zeitzeichensender MSF auf 60 kHz in Anthorn. Thema sind Geschichte, Aufgaben und Perspektiven des Senders.",
+      "quelle": {
+        "name": "Funkamateur",
+        "url": "https://www.funkamateur.de/nachrichtendetails/items/MSF-Webinar.html",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-12-04",
+      "wichtigkeit": 3,
+      "region": "EU",
+      "tags": [
+        "MSF",
+        "RSGB",
+        "Zeitzeichen"
+      ],
+      "termin": {
+        "beginn": "2026-12-07T20:00:00Z",
+        "ende": "2026-12-07T23:59:00Z",
+        "rufzeichen": [],
+        "baender": [],
+        "betriebsarten": []
+      },
+      "video": null
+    },
+    {
+      "id": "2026-W49-022",
+      "typ": "termin",
+      "rubrik": "veranstaltung",
+      "titel": "Treff.DARC am 7. Dezember: Barrieren beim Funken abbauen",
+      "zusammenfassung": "Nach einer ersten Videokonferenz zum Thema Funkbetrieb mit Einschränkungen lädt der DARC am 7. Dezember erneut in den Treff.DARC ein. Auslöser war ein Beitrag von DA6NB in der CQ DL 7/26. Ziel ist, die Situation für Menschen mit Einschränkungen im Amateurfunk nachhaltig zu verbessern.",
+      "quelle": {
+        "name": "DARC",
+        "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/im-treffdarc-wieder-am-7-dezember-gemeinsam-huerden-beim-funken-abbauen/",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-12-02",
+      "wichtigkeit": 3,
+      "region": "DL",
+      "tags": [
+        "Treff.DARC",
+        "Barrierefreiheit"
+      ],
+      "termin": {
+        "beginn": "2026-12-07T00:00:00Z",
+        "ende": "2026-12-07T23:59:00Z",
+        "rufzeichen": [],
+        "baender": [],
+        "betriebsarten": []
+      },
+      "video": null
+    },
+    {
+      "id": "2026-W49-023",
+      "typ": "artikel",
+      "rubrik": "technik",
+      "titel": "Antennensimulator von N1UL/DJ2LR in Version 1.3",
+      "zusammenfassung": "Ulrich Rohde, N1UL/DJ2LR, hat seinen kostenlosen „N1UL Ham Antenna Simulator“ auf Version 1.3 aktualisiert. Der Download liegt auf dem DARC-Server und setzt einen Login auf der DARC-Webseite voraus.",
+      "quelle": {
+        "name": "DARC",
+        "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/kostenloser-antennensimulator-von-dj2lr-update-auf-version-13/",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-12-04",
+      "wichtigkeit": 3,
+      "region": "DL",
+      "tags": [
+        "Antennensimulator",
+        "Software"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W49-024",
+      "typ": "artikel",
+      "rubrik": "verband",
+      "titel": "Amateurfunk in ARD-Mediathek und im Fernsehen",
+      "zusammenfassung": "DG5HX weist auf einen zehnminütigen Beitrag der ARD-Audiothek über den Ortsverband Wolmirstedt (W37) hin: „Unter Funkern – Mit Radiowellen um die Welt“ vom 2. Dezember. Hinzu kommen zwei Fernsehbeiträge, darunter ein Bericht im Hamburg Journal des NDR.",
+      "quelle": {
+        "name": "DARC",
+        "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/amateurfunk-in-den-medien/",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-12-04",
+      "wichtigkeit": 3,
+      "region": "DL",
+      "tags": [
+        "Medien",
+        "Öffentlichkeitsarbeit"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W49-025",
+      "typ": "artikel",
+      "rubrik": "verband",
+      "titel": "DARC: 4.674 Mitglieder engagieren sich ehrenamtlich",
+      "zusammenfassung": "Zum Internationalen Tag des Ehrenamts am 5. Dezember nennt der DARC 4.674 Mitglieder, die sich derzeit ehrenamtlich engagieren.",
+      "quelle": {
+        "name": "DARC",
+        "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/4674-ehrenamtliche-stuetzen-den-amateurfunk/",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-12-04",
+      "wichtigkeit": 3,
+      "region": "DL",
+      "tags": [
+        "DARC",
+        "Ehrenamt"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W49-026",
+      "typ": "artikel",
+      "rubrik": "verband",
+      "titel": "HBradio 6/2026 online: Streit um KI im Contest",
+      "zusammenfassung": "Die USKA hat die letzte HBradio-Ausgabe des Jahres als PDF veröffentlicht. Im Editorial plädiert HB9EGZ nach dem WRTC 2026 für Fairplay beim Logabgleich; ein weiterer Beitrag behandelt die Kontroverse um KI im Contest. Dazu kommen technische Beiträge.",
+      "quelle": {
+        "name": "USKA",
+        "url": "https://uska.ch/de/hbradio-6-2026-online/",
+        "sprache": "de"
+      },
+      "veroeffentlicht": null,
+      "wichtigkeit": 3,
+      "region": "DACH",
+      "tags": [
+        "HBradio",
+        "USKA",
+        "Contest"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W49-027",
+      "typ": "artikel",
+      "rubrik": "regulatorik",
+      "titel": "FCC erhöht Gebühren für Amateurfunklizenzen von 35 auf 45 US-Dollar",
+      "zusammenfassung": "Die US-Behörde FCC hat am 3. Dezember per Order die Gebühren an die Inflation angepasst. Für neue oder verlängerte Amateurlizenzen und Wunschrufzeichen steigt die Gebühr von 35 auf 45 US-Dollar; Adress- und Namensänderungen bleiben frei. Die Gebühren gelten 30 Tage nach Veröffentlichung im Federal Register.",
+      "quelle": {
+        "name": "ARRL News",
+        "url": "https://www.arrl.org/news/fcc-increases-amateur-application-fees-for-inflation",
+        "sprache": "en"
+      },
+      "veroeffentlicht": "2026-12-04",
+      "wichtigkeit": 3,
+      "region": "INT",
+      "tags": [
+        "FCC",
+        "Gebühren",
+        "USA"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W49-028",
+      "typ": "artikel",
+      "rubrik": "veranstaltung",
+      "titel": "Bergheimer Funkmarkt am 6. März 2027: Tischbuchung gestartet",
+      "zusammenfassung": "Der 44. Bergheimer Funkmarkt findet am Samstag, 6. März 2027, von 9 bis 14 Uhr im Bürgerhaus Bergheim statt. Händler können Tische seit dem 1. Dezember über die Webseite des OV G20 buchen; Strom steht nur begrenzt zur Verfügung.",
+      "quelle": {
+        "name": "Funkamateur",
+        "url": "https://www.funkamateur.de/nachrichtendetails/items/bergheimer-funkmarkt-tischreservierung-beginnt.html",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-12-01",
+      "wichtigkeit": 3,
+      "region": "DL",
+      "tags": [
+        "Funkmarkt",
+        "Bergheim",
+        "Flohmarkt"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W49-029",
+      "typ": "artikel",
+      "rubrik": "technik",
+      "titel": "Waveglass: offener Treiber für günstige MSi2500-SDRs",
+      "zusammenfassung": "Erik Thiart hat mit Waveglass Core einen MIT-lizenzierten Treiber für SDRs auf Basis von MSi2500/MSi001 geschrieben, die als RSP1-Klone verkauft werden. Er enthält ein SoapySDR-Modul für SDR++, GQRX und GNU Radio und läuft unter Linux und macOS, auch auf dem Raspberry Pi.",
+      "quelle": {
+        "name": "RTL-SDR Blog",
+        "url": "https://www.rtl-sdr.com/waveglass-an-open-source-driver-for-cheap-msi2500-msi001-rsp1-clones-and-a-24-7-raspberry-pi-radio-logger/",
+        "sprache": "en"
+      },
+      "veroeffentlicht": "2026-12-04",
+      "wichtigkeit": 3,
+      "region": "INT",
+      "tags": [
+        "SDR",
+        "Software",
+        "Raspberry Pi"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W49-030",
+      "typ": "artikel",
+      "rubrik": "technik",
+      "titel": "ATSC-1.0-Fernsehen mit einem einzelnen RTL-SDR durch gezieltes Aliasing",
+      "zusammenfassung": "Ein Reddit-Nutzer empfängt nordamerikanisches ATSC-1.0-Fernsehen mit einem RTL-SDR Blog V3 und einer NVIDIA-GPU. Das 5,38 MHz breite Signal übersteigt die maximal 3,2 MHz Bandbreite des Dongles; der Trick besteht darin, das Signal absichtlich aliasen zu lassen.",
+      "quelle": {
+        "name": "RTL-SDR Blog",
+        "url": "https://www.rtl-sdr.com/receiving-live-atsc-1-0-tv-on-a-single-rtl-sdr-by-deliberately-aliasing-the-6-mhz-channel/",
+        "sprache": "en"
+      },
+      "veroeffentlicht": "2026-12-03",
+      "wichtigkeit": 3,
+      "region": "INT",
+      "tags": [
+        "SDR",
+        "RTL-SDR",
+        "ATSC"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W49-031",
+      "typ": "video",
+      "rubrik": "technik",
+      "titel": "Amateurfunk-News Dezember 2026: Voyager 1, IC-7110 und Klasse E im Ausland",
+      "zusammenfassung": "Laut Videobeschreibung behandelt die Ausgabe mit Stand 28. November unter anderem Voyager 1, von der seit Mitte November nur noch der Träger ankommt, und die Preisempfehlung für den Icom IC-7110. Weitere Themen sind der E38-Weltatlas für Funken mit Klasse E im Ausland, Geminiden und ARRL 10m Contest sowie die Bilanz der KH8A-DXpedition.",
+      "quelle": {
+        "name": "DL2YMR",
+        "url": "https://www.youtube.com/watch?v=o1Ji5GrE010",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-12-03",
+      "wichtigkeit": 2,
+      "region": "DL",
+      "tags": [
+        "Amateurfunk-News",
+        "Voyager 1",
+        "IC-7110"
+      ],
+      "termin": null,
+      "video": {
+        "kanal": "DL2YMR",
+        "video_id": "o1Ji5GrE010",
+        "dauer": null,
+        "nur_beschreibung": true
+      }
+    },
+    {
+      "id": "2026-W49-032",
+      "typ": "video",
+      "rubrik": "technik",
+      "titel": "IC-705: FT8 und APRS per Custom-Firmware direkt am Funkgerät",
+      "zusammenfassung": "Laut Videobeschreibung zeigt das Video die Installation der inoffiziellen SQ6EMM-Firmware für IC-705 und IC-9700, die Decoder für FT8, JT4, Q65, PI4 und WSPR sowie APRS und bis zu acht Transverter ergänzt. Die Firmware wird nicht von Icom unterstützt; die alte Version bleibt parallel im Gerät.",
+      "quelle": {
+        "name": "Funkwelle",
+        "url": "https://www.youtube.com/watch?v=PVlhDC4V2gw",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-12-04",
+      "wichtigkeit": 2,
+      "region": "DL",
+      "tags": [
+        "IC-705",
+        "Custom-Firmware",
+        "FT8"
+      ],
+      "termin": null,
+      "video": {
+        "kanal": "Funkwelle",
+        "video_id": "PVlhDC4V2gw",
+        "dauer": null,
+        "nur_beschreibung": true
+      }
+    },
+    {
+      "id": "2026-W49-033",
+      "typ": "video",
+      "rubrik": "technik",
+      "titel": "Automatischer Tuner mAT-1F für den Yaesu FTX-1 Field im Vergleich zum FC-80",
+      "zusammenfassung": "Laut Videobeschreibung funktionierten ältere mAT-1F-Tuner nach der FTX-1-Firmware vom 28. August 2026 nicht mehr; der Hersteller hat eine überarbeitete Version herausgebracht. Das Video vergleicht sie mit dem Yaesu FC-80, der laut Beschreibung etwa doppelt so viel kostet.",
+      "quelle": {
+        "name": "Funkwelle",
+        "url": "https://www.youtube.com/watch?v=oFUCUZQSRrA",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-12-01",
+      "wichtigkeit": 3,
+      "region": "DL",
+      "tags": [
+        "FTX-1",
+        "Antennentuner",
+        "mAT-1F"
+      ],
+      "termin": null,
+      "video": {
+        "kanal": "Funkwelle",
+        "video_id": "oFUCUZQSRrA",
+        "dauer": null,
+        "nur_beschreibung": true
+      }
+    },
+    {
+      "id": "2026-W49-034",
+      "typ": "video",
+      "rubrik": "technik",
+      "titel": "Vorbereitung eines Public-Service-Einsatzes: Einsatzbericht, Checklisten, FLDIGI und APRS",
+      "zusammenfassung": "Laut Videobeschreibung erklärt KM4ACK, wie sein Club die Funkunterstützung für einen Weihnachtsumzug vorbereitet. Dazu gehören die Auswertung des Vorjahresberichts, Geräte-Checklisten und die Prüfung aller Funkgeräte. Registrierungsdaten werden per FLDIGI über 2m-Simplex übertragen, wichtige Orte als APRS-Objekte markiert.",
+      "quelle": {
+        "name": "KM4ACK",
+        "url": "https://www.youtube.com/watch?v=cPj-371T4sk",
+        "sprache": "en"
+      },
+      "veroeffentlicht": "2026-12-04",
+      "wichtigkeit": 3,
+      "region": "INT",
+      "tags": [
+        "Public Service",
+        "EmComm",
+        "APRS"
+      ],
+      "termin": null,
+      "video": {
+        "kanal": "KM4ACK",
+        "video_id": "cPj-371T4sk",
+        "dauer": null,
+        "nur_beschreibung": true
+      }
+    },
+    {
+      "id": "2026-W49-035",
+      "typ": "video",
+      "rubrik": "technik",
+      "titel": "Baofeng DM-32UV: welche Custom-Firmware unterstützt welche Betriebsarten",
+      "zusammenfassung": "Laut Videobeschreibung geht es darum, welche Custom-Firmware für das Baofeng DM-32UV sinnvoll ist. Wer zusätzlich D-Star und M17 nutzen will, kommt an einer bestimmten Firmware samt Web-Flasher nicht vorbei; für andere Geräte verweist das Video auf eine Sammlung von Firmware-Werkzeugen.",
+      "quelle": {
+        "name": "AlpineRadioWaves (AH6UN/OE4JHW)",
+        "url": "https://www.youtube.com/watch?v=r6ehJntDq5I",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-12-01",
+      "wichtigkeit": 3,
+      "region": "DACH",
+      "tags": [
+        "Baofeng DM-32UV",
+        "Firmware",
+        "D-Star"
+      ],
+      "termin": null,
+      "video": {
+        "kanal": "AlpineRadioWaves (AH6UN/OE4JHW)",
+        "video_id": "r6ehJntDq5I",
+        "dauer": null,
+        "nur_beschreibung": true
+      }
+    }
+  ]
+}
