@@ -1,0 +1,664 @@
+{
+  "kw": "2026-W50",
+  "zeitraum": {
+    "von": "2026-12-07",
+    "bis": "2026-12-13"
+  },
+  "erstellt": "2026-12-13T06:03:17+01:00",
+  "ueberblick": "Ungarn hat als erstes Land der IARU-Region 1 Versuchsbetrieb auf 7200 bis 7300 kHz genehmigt. In den USA ist das FCC-System für Lizenzanträge der Prüfungskoordinatoren ausgefallen, in Österreich steigen die Amateurfunkgebühren zum 1. Januar 2027. AMSAT hat sich im FCC-Verfahren zu Satellitendirektverbindungen im 2,4- und 5,8-GHz-Bereich geäußert. Bei den Satelliten gibt es erste Verbindungen über SO-131, und die QO-100-Baken wurden am 12. Dezember kurz abgeschaltet.",
+  "ausbreitung": "Der solare Flux lag laut DARC um 120 Einheiten und fiel zuletzt auf 111; die Prognose nennt 110 bis 115. Die geomagnetische Aktivität blieb mit Kp 2 bis 3 gering, zeitweise erreichte der Kp-Wert 4. Die Sonnenfleckengruppe 4587 kann einzelne M-Flares erzeugen. Tagsüber sind die oberen Bänder offen, nachts die unteren.",
+  "meldungen": [
+    {
+      "id": "2026-W50-001",
+      "typ": "artikel",
+      "rubrik": "regulatorik",
+      "titel": "Ungarn erlaubt Versuchsbetrieb auf 7200 bis 7300 kHz",
+      "zusammenfassung": "Ungarn hat als erstes Land der IARU-Region 1 experimentellen Amateurfunkbetrieb im Bereich 7200 bis 7300 kHz genehmigt. Der Versuch gilt bis zum 31. Mai 2027, läuft an zehn Standorten mit 40 Funkamateuren und erlaubt bis zu 1500 W in CW und SSB. Er ist keine allgemeine Erweiterung des 40m-Bands; die Daten sollen Diskussionen im Vorfeld der Weltfunkkonferenz 2027 dienen.",
+      "quelle": {
+        "name": "DARC",
+        "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/ungarn-experimenteller-amateurfunkbetrieb-7200-7300-khz-update/",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-12-08",
+      "wichtigkeit": 1,
+      "region": "EU",
+      "tags": [
+        "40m",
+        "IARU Region 1",
+        "WRC-27",
+        "Ungarn"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W50-002",
+      "typ": "artikel",
+      "rubrik": "regulatorik",
+      "titel": "FCC-System für Lizenzanträge der Prüfungskoordinatoren ausgefallen",
+      "zusammenfassung": "Das Electronic-Batch-Filing-System der FCC arbeitet laut ARRL VEC seit dem 9. Dezember nicht mehr, nachdem es seit dem 1. Dezember zeitweise Störungen gab. Prüfungskoordinatoren in den USA, die das System nutzen, können Lizenzanträge deshalb nicht elektronisch einreichen. Am 8. Dezember wurden nur 28 Anträge verarbeitet, sonst sind es Hunderte.",
+      "quelle": {
+        "name": "ARRL",
+        "url": "https://www.arrl.org/news/fcc-amateur-radio-license-processing-delays",
+        "sprache": "en"
+      },
+      "veroeffentlicht": "2026-12-09",
+      "wichtigkeit": 2,
+      "region": "INT",
+      "tags": [
+        "FCC",
+        "Lizenz",
+        "ARRL VEC",
+        "USA"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W50-003",
+      "typ": "artikel",
+      "rubrik": "regulatorik",
+      "titel": "Österreich: Amateurfunkgebühren steigen zum 1. Januar 2027",
+      "zusammenfassung": "Die Indexanpassung der TKG-Gebühren (BGBl. II Nr. 267/2026) gilt auch für den Amateurfunk, trotz der Ankündigung des Finanzministers, Gebühren nicht zu erhöhen. Die Gebühr nach § 15 Abs. 1 steigt von 200 auf 206,40 Euro, die nach Abs. 2 von 50 auf 51,60 Euro und die nach Abs. 3 von 800 auf 825,60 Euro. Der ÖVSV beruft sich auf eine Auskunft des Fernmeldebüros.",
+      "quelle": {
+        "name": "ÖVSV",
+        "url": "https://www.oevsv.at/oevsv/aktuelles/Die-Gebuehren-fuer-den-Amateurfunk-steigen-am-1.1.2027/",
+        "sprache": "de"
+      },
+      "veroeffentlicht": null,
+      "wichtigkeit": 2,
+      "region": "DACH",
+      "tags": [
+        "Gebühren",
+        "Österreich",
+        "ÖVSV"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W50-004",
+      "typ": "artikel",
+      "rubrik": "regulatorik",
+      "titel": "AMSAT antwortet auf FCC-Vorschlag zu Direktverbindungen mit Satelliten",
+      "zusammenfassung": "AMSAT hat am 7. Dezember Reply Comments im FCC-Verfahren ET Docket 26-169 eingereicht. Die FCC will Geräten ohne Lizenz im 2,4- und 5,8-GHz-Bereich die direkte Verbindung zu Satelliten erlauben; betroffen wären auch die Amateurfunksatelliten-Segmente 2400 bis 2450 MHz und 5830 bis 5850 MHz. AMSAT lehnt den Dienst nicht ab, fordert aber, diese Segmente auszunehmen. Das wöchentliche AMSAT-Bulletin ANS-347 nennt außerdem unter anderem die Software KissTool 4.3 und die Pass-Planer-App SatPass.",
+      "quelle": {
+        "name": "AMSAT-NA",
+        "url": "https://www.amsat.org/ans-347-amsat-news-service-weekly-bulletins/",
+        "sprache": "en"
+      },
+      "veroeffentlicht": "2026-12-13",
+      "wichtigkeit": 2,
+      "region": "INT",
+      "tags": [
+        "AMSAT",
+        "FCC",
+        "2,4 GHz",
+        "5,8 GHz",
+        "ANS"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W50-005",
+      "typ": "artikel",
+      "rubrik": "satellit",
+      "titel": "Erste Verbindungen über den FM-Satelliten SO-131",
+      "zusammenfassung": "Der FM-Satellit SO-131 (UNNE-1B) ist seit dem 13. November 2026 durchgehend in Betrieb. Bis zum 5. Dezember gingen 335 Empfangsmeldungen von 110 Stationen ein; am 2. Dezember gelang eine Verbindung über 952 km. Das Relais nutzt 145,925 MHz im Uplink und 436,888 MHz im Downlink und ist mittwochs digitalen Betriebsarten vorbehalten.",
+      "quelle": {
+        "name": "DARC",
+        "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/erste-erfolgreiche-verbindungen-ueber-so-131/",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-12-09",
+      "wichtigkeit": 2,
+      "region": "INT",
+      "tags": [
+        "SO-131",
+        "FM-Satellit",
+        "AMSAT"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W50-006",
+      "typ": "artikel",
+      "rubrik": "satellit",
+      "titel": "QO-100: Baken am 12. Dezember zeitweise abgeschaltet",
+      "zusammenfassung": "Die AMSAT-DL schaltete wegen Wartungsarbeiten am Samstag, 12. Dezember, alle Baken auf QO-100 sowie LEILA zeitweise ab. Der Transponderbetrieb blieb davon unberührt. Betroffen waren vor allem Nutzer, die die Bake als Frequenzreferenz verwenden.",
+      "quelle": {
+        "name": "DARC",
+        "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/qo-100-kurzzeitige-abschaltung-der-baken-am-12-dezember/",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-12-10",
+      "wichtigkeit": 2,
+      "region": "INT",
+      "tags": [
+        "QO-100",
+        "AMSAT-DL",
+        "Bake"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W50-007",
+      "typ": "artikel",
+      "rubrik": "satellit",
+      "titel": "CatSat ist nach 879 Tagen im Orbit verglüht",
+      "zusammenfassung": "Der 6U-CubeSat CatSat der University of Arizona trat am 30. November 2026 wieder in die Atmosphäre ein. Er erprobte eine aufblasbare Antenne im X-Band bei 10,47 GHz und hatte einen linearen Transponder von 5,663 GHz auf 10,47 GHz. Am 26. April 2026 gelang darüber nach Angaben des Teams ein erster CW-Kontakt zwischen zwei Amateurstationen auf diesen Frequenzen.",
+      "quelle": {
+        "name": "DARC",
+        "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/catsat-verglueht/",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-12-08",
+      "wichtigkeit": 3,
+      "region": "INT",
+      "tags": [
+        "CatSat",
+        "CubeSat",
+        "SHF"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W50-008",
+      "typ": "artikel",
+      "rubrik": "satellit",
+      "titel": "ARISS-Kontakt mit Schule in Dublin am 10. Dezember angekündigt",
+      "zusammenfassung": "Astronaut Luke Delaney sollte am 10. Dezember ab 12:00 UTC mit der Saint Colmcille's National School in Dublin sprechen. Rufzeichen waren OR4ISS an Bord und EI1ISS am Boden. Der Kontakt war auf 145,800 MHz zu hören, Sprache Englisch.",
+      "quelle": {
+        "name": "Funkamateur",
+        "url": "https://www.funkamateur.de/nachrichtendetails/items/ariss_10dezember2026.html",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-12-09",
+      "wichtigkeit": 3,
+      "region": "EU",
+      "tags": [
+        "ARISS",
+        "ISS",
+        "Schulkontakt"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W50-009",
+      "typ": "artikel",
+      "rubrik": "verband",
+      "titel": "DARC-App mit Audiowiedergabe der Rundsprüche",
+      "zusammenfassung": "Die neue Version der DARC-App spielt Rundsprüche direkt in der Ausgabenübersicht ab, mit Zeitleiste und Sprung um 15 Sekunden. Heruntergeladene CQ-DL-Ausgaben und Rundspruch-PDFs lassen sich offline öffnen. Dazu kommen anklickbare Links, Weiterleitungen zu Log.DARC, Mein.DARC und Treff.DARC sowie Verbesserungen für Screenreader.",
+      "quelle": {
+        "name": "DARC",
+        "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/darc-app-neue-version-mit-zahlreichen-verbesserungen/",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-12-08",
+      "wichtigkeit": 3,
+      "region": "DL",
+      "tags": [
+        "DARC-App",
+        "Rundspruch",
+        "CQ DL"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W50-010",
+      "typ": "artikel",
+      "rubrik": "verband",
+      "titel": "DARC schränkt Matrix-Server für neue externe Konten ein",
+      "zusammenfassung": "Wegen anhaltender Spam-Wellen von fremden Matrix-Servern sperrt der DARC die Chaträume vorübergehend für neue externe Accounts. Bestehende Zugänge bleiben zunächst bestehen. Der Server war bewusst offen angelegt, damit auch Nichtmitglieder teilnehmen können.",
+      "quelle": {
+        "name": "DARC",
+        "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/darc-matrix-server-foederation-voruebergehend-eingeschraenkt/",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-12-07",
+      "wichtigkeit": 3,
+      "region": "DL",
+      "tags": [
+        "Matrix",
+        "Chat",
+        "DARC"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W50-011",
+      "typ": "artikel",
+      "rubrik": "technik",
+      "titel": "Wavelog@DARC auf Version 3.2.6 aktualisiert",
+      "zusammenfassung": "Das Logbuch des DARC unter log.darc.de läuft jetzt mit Wavelog 3.2.6. Die Version bringt Fehlerbehebungen und Verbesserungen bei der Bedienung, dem ADIF-Import und beim Arbeiten über Satellit.",
+      "quelle": {
+        "name": "DARC",
+        "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/wavelogdarc-erhaelt-bugfixes-im-rahmen-der-versionspflege-9/",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-12-08",
+      "wichtigkeit": 3,
+      "region": "DL",
+      "tags": [
+        "Wavelog",
+        "Logbuch",
+        "ADIF"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W50-012",
+      "typ": "artikel",
+      "rubrik": "ausbreitung",
+      "titel": "Funkwetter: ruhige Bedingungen, einzelne M-Flares möglich",
+      "zusammenfassung": "Laut DARC-Funkwetter blieb die geomagnetische Aktivität gering; ein koronales Loch sorgte kurz für Kp-Werte von 3 bis 4. Die Sonnenfleckengruppe 4587 kann einzelne M-Flares erzeugen, der solare Flux sank von 137 auf 111. Für das Wochenende erwartet das HF-Referat überwiegend ruhige Bedingungen mit mäßigen bis teils guten DX-Möglichkeiten und geringem Risiko für einen G1-Sturm.",
+      "quelle": {
+        "name": "DARC",
+        "url": "https://www.darc.de/nachrichten/meldungen/archiv-details/news/funkwetter-weekly-20261212/",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-12-12",
+      "wichtigkeit": 2,
+      "region": "DL",
+      "tags": [
+        "Funkwetter",
+        "Sonnenaktivität",
+        "DX"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W50-013",
+      "typ": "artikel",
+      "rubrik": "contest",
+      "titel": "USKA-Weihnachtscontest: Barrierefrei loggen mit N3FJP",
+      "zusammenfassung": "Die USKA stellt vor, wie blinde und sehbehinderte Funkamateure am USKA-Weihnachtscontest teilnehmen können. HB9CCS empfiehlt das EU-DX-Contestprogramm von N3FJP, das sich mit Screenreader bedienen lässt. Ohne Registrierung sind nur 30 Verbindungen möglich, die Registrierung kostet 8,99 US-Dollar und sollte vor dem Contest erfolgen.",
+      "quelle": {
+        "name": "USKA",
+        "url": "https://uska.ch/de/barrierefrei-loggen-am-uska-weihnachtscontest/",
+        "sprache": "de"
+      },
+      "veroeffentlicht": null,
+      "wichtigkeit": 3,
+      "region": "DACH",
+      "tags": [
+        "USKA",
+        "Contest",
+        "Barrierefreiheit"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W50-014",
+      "typ": "artikel",
+      "rubrik": "verband",
+      "titel": "Schweiz: WhatsApp-Gruppe für blinde und sehbehinderte Funkamateure",
+      "zusammenfassung": "Die IG Blind HAMs Switzerland betreibt jetzt eine WhatsApp-Gruppe zum Austausch unter blinden und sehbehinderten Funkamateuren in der Schweiz. Interessierte ohne Einschränkung sind ausdrücklich willkommen.",
+      "quelle": {
+        "name": "USKA",
+        "url": "https://uska.ch/de/neue-whatsapp-gruppe-fuer-blinde-und-sehbehinderte-funkamateure/",
+        "sprache": "de"
+      },
+      "veroeffentlicht": null,
+      "wichtigkeit": 3,
+      "region": "DACH",
+      "tags": [
+        "USKA",
+        "Barrierefreiheit"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W50-015",
+      "typ": "artikel",
+      "rubrik": "technik",
+      "titel": "Baofeng DM-32 lässt sich per DMR-Funk übernehmen",
+      "zusammenfassung": "Ein Pufferüberlauf in der Verarbeitung von DMR-Nachrichten erlaubt es, das Handfunkgerät Baofeng DM-32 über die Funkstrecke zu kompromittieren. Im Beispiel zeigt das Display „PWND“ und der Sender wird dauerhaft getastet. Hackaday berichtet über die Demonstration.",
+      "quelle": {
+        "name": "Hackaday",
+        "url": "https://hackaday.com/2026/12/11/baofeng-dm-32-radio-hacked-over-the-air/",
+        "sprache": "en"
+      },
+      "veroeffentlicht": "2026-12-11",
+      "wichtigkeit": 2,
+      "region": "INT",
+      "tags": [
+        "Baofeng",
+        "DMR",
+        "Sicherheit"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W50-016",
+      "typ": "artikel",
+      "rubrik": "technik",
+      "titel": "OpenShortWave: SSB-Transceiver mit Polarmodulation",
+      "zusammenfassung": "Das Projekt OpenShortWave von TechnikWeber ist ein Mehrband-Kurzwellentransceiver, der SSB mit einem Polarsender erzeugt. Phasenmoduliertes HF-Signal und amplitudenmodulierte Versorgung der Endstufe ersetzen Filter oder Phasenschieber. Hackaday stellt die Konstruktion vor.",
+      "quelle": {
+        "name": "Hackaday",
+        "url": "https://hackaday.com/2026/12/08/an-ssb-transceiver-using-polar-modulation/",
+        "sprache": "en"
+      },
+      "veroeffentlicht": "2026-12-08",
+      "wichtigkeit": 3,
+      "region": "INT",
+      "tags": [
+        "SSB",
+        "Selbstbau",
+        "Polarmodulation"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W50-017",
+      "typ": "artikel",
+      "rubrik": "technik",
+      "titel": "Frequenzgenerator mit Cheap Yellow Display von F1CJN",
+      "zusammenfassung": "Alain Fort, F1CJN, baut aus dem ESP32-Touchscreenboard „Cheap Yellow Display“ und einem PLL-Synthesizer-Baustein einen HF-Generator. Die Frequenz wird am Touchscreen eingestellt.",
+      "quelle": {
+        "name": "Hackaday",
+        "url": "https://hackaday.com/2026/12/10/the-cheap-yellow-display-becomes-a-frequency-generator/",
+        "sprache": "en"
+      },
+      "veroeffentlicht": "2026-12-10",
+      "wichtigkeit": 3,
+      "region": "INT",
+      "tags": [
+        "ESP32",
+        "Selbstbau",
+        "Generator"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W50-018",
+      "typ": "artikel",
+      "rubrik": "technik",
+      "titel": "SDR-Receiver 1.22 für macOS dekodiert Radiosonden",
+      "zusammenfassung": "Die macOS-Software SDR-Receiver von DL8MRE hat in Version 1.22 einen Decoder für Radiosonden erhalten. Er verfolgt Vaisala RS41, Graw DFM sowie Meteomodem M10 und M20 innerhalb der empfangenen Bandbreite gleichzeitig. Außerdem arbeitet der Scanner deutlich schneller.",
+      "quelle": {
+        "name": "RTL-SDR Blog",
+        "url": "https://www.rtl-sdr.com/sdr-receiver-updated-to-v1-22-adds-radiosonde-decoder-and-a-much-faster-scanner-for-macos/",
+        "sprache": "en"
+      },
+      "veroeffentlicht": "2026-12-11",
+      "wichtigkeit": 3,
+      "region": "INT",
+      "tags": [
+        "SDR",
+        "macOS",
+        "Radiosonden"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W50-019",
+      "typ": "artikel",
+      "rubrik": "technik",
+      "titel": "Type 5 Receiver Free empfängt DRM30 und DRM+",
+      "zusammenfassung": "Newglee, ein Hersteller von DRM-Sendetechnik, bietet die kostenlose Windows-Software „Type 5 Receiver Free“ an. Sie empfängt DRM30 und DRM+ und unterstützt RTL-SDR, Airspy HF+ und SDRplay RSP.",
+      "quelle": {
+        "name": "RTL-SDR Blog",
+        "url": "https://www.rtl-sdr.com/type-5-receiver-free-a-windows-drm30-and-drm-receiver-for-rtl-sdr-with-built-in-xhe-aac-decoding/",
+        "sprache": "en"
+      },
+      "veroeffentlicht": "2026-12-11",
+      "wichtigkeit": 3,
+      "region": "INT",
+      "tags": [
+        "DRM",
+        "SDR",
+        "Windows"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W50-020",
+      "typ": "termin",
+      "rubrik": "dx",
+      "titel": "ZD7LC von St. Helena ab 14. Dezember",
+      "zusammenfassung": "ZR6LC ist vom 14. Dezember 2026 bis 1. Januar 2027 von St. Helena (IOTA AF-022) aktiv. Geplant sind SSB und CW auf 40m, 20m, 17m, 15m, 12m und 10m. QSL über LoTW und Club Log OQRS.",
+      "quelle": {
+        "name": "NG3K",
+        "url": "https://www.qrz.com/db/ZD7LC",
+        "sprache": "en"
+      },
+      "veroeffentlicht": null,
+      "wichtigkeit": 2,
+      "region": "INT",
+      "tags": [
+        "ZD7LC",
+        "St. Helena",
+        "DXpedition"
+      ],
+      "termin": {
+        "beginn": "2026-12-14T00:00:00Z",
+        "ende": "2027-01-01T23:59:00Z",
+        "rufzeichen": [
+          "ZD7LC"
+        ],
+        "baender": [
+          "40m",
+          "20m",
+          "17m",
+          "15m",
+          "12m",
+          "10m"
+        ],
+        "betriebsarten": [
+          "SSB",
+          "CW"
+        ]
+      },
+      "video": null
+    },
+    {
+      "id": "2026-W50-021",
+      "typ": "termin",
+      "rubrik": "dx",
+      "titel": "VP8DPD von den Falklandinseln ab 14. Dezember",
+      "zusammenfassung": "G3WIP funkt vom 14. Dezember 2026 bis 20. Januar 2027 als VP8DPD aus Stanley auf den Falklandinseln. Vorgesehen sind SSB und FT8 im Bereich 40m bis 10m. QSL über LoTW.",
+      "quelle": {
+        "name": "NG3K",
+        "url": "https://www.qrz.com/db/VP8DPD",
+        "sprache": "en"
+      },
+      "veroeffentlicht": null,
+      "wichtigkeit": 3,
+      "region": "INT",
+      "tags": [
+        "VP8DPD",
+        "Falklandinseln",
+        "DXpedition"
+      ],
+      "termin": {
+        "beginn": "2026-12-14T00:00:00Z",
+        "ende": "2027-01-20T23:59:00Z",
+        "rufzeichen": [
+          "VP8DPD"
+        ],
+        "baender": [],
+        "betriebsarten": [
+          "SSB",
+          "FT8"
+        ]
+      },
+      "video": null
+    },
+    {
+      "id": "2026-W50-022",
+      "typ": "artikel",
+      "rubrik": "dx",
+      "titel": "XU7O: DL7BO funkt bis Jahresende aus Kambodscha",
+      "zusammenfassung": "DL7BO ist seit dem 21. November 2026 als XU7O aus Kambodscha aktiv, vorgesehen ist Betrieb bis 31. Dezember. Er arbeitet auf Kurzwelle einschließlich 60m, vor allem in FT8, und nur gelegentlich. QSL über DL4WK.",
+      "quelle": {
+        "name": "NG3K",
+        "url": "https://www.qrz.com/db/XU7O",
+        "sprache": "en"
+      },
+      "veroeffentlicht": null,
+      "wichtigkeit": 3,
+      "region": "INT",
+      "tags": [
+        "XU7O",
+        "Kambodscha",
+        "DL7BO"
+      ],
+      "termin": null,
+      "video": null
+    },
+    {
+      "id": "2026-W50-023",
+      "typ": "video",
+      "rubrik": "technik",
+      "titel": "Radtel RT-950 Pro mit Ferrite-Firmware im Test",
+      "zusammenfassung": "Laut Videobeschreibung stellt das Video das Dualband-Handfunkgerät Radtel RT-950 Pro mit 10 W, drei VFOs, GPS und APRS vor. Schwerpunkt ist die frei verfügbare Ferrite-Firmware mit Backup, Installation über die Ferrite Console und Einrichtung von Rufzeichen und Kanälen.",
+      "quelle": {
+        "name": "Funkwelle",
+        "url": "https://www.youtube.com/watch?v=Vebv1S27Rkc",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-12-11",
+      "wichtigkeit": 3,
+      "region": "DL",
+      "tags": [
+        "Handfunkgerät",
+        "Firmware",
+        "RT-950 Pro"
+      ],
+      "termin": null,
+      "video": {
+        "kanal": "Funkwelle",
+        "video_id": "Vebv1S27Rkc",
+        "dauer": null,
+        "nur_beschreibung": true
+      }
+    },
+    {
+      "id": "2026-W50-024",
+      "typ": "video",
+      "rubrik": "regulatorik",
+      "titel": "Funkgerät bei Stromausfall: Was ohne Lizenz erlaubt ist",
+      "zusammenfassung": "Laut Videobeschreibung vergleicht DL2YMR Radio, PMR446, Freenet und CB-Funk für den Fall eines längeren Stromausfalls und nennt die Regeln der Bundesnetzagentur für PMR446 und Freenet seit Ende 2025. Das Video enthält einen Reichweitentest mit 0,5 W und erklärt, was Notfunk im Amateurfunk zusätzlich bietet.",
+      "quelle": {
+        "name": "DL2YMR",
+        "url": "https://www.youtube.com/watch?v=Lj6arOwzIgQ",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-12-11",
+      "wichtigkeit": 3,
+      "region": "DL",
+      "tags": [
+        "Notfunk",
+        "PMR446",
+        "Freenet",
+        "CB-Funk"
+      ],
+      "termin": null,
+      "video": {
+        "kanal": "DL2YMR",
+        "video_id": "Lj6arOwzIgQ",
+        "dauer": null,
+        "nur_beschreibung": true
+      }
+    },
+    {
+      "id": "2026-W50-025",
+      "typ": "video",
+      "rubrik": "technik",
+      "titel": "EasySA: eigene Firmware für das TinySA Ultra",
+      "zusammenfassung": "Laut Videobeschreibung haben AH6UN/OE4JHW und ein französischer Entwickler eine experimentelle Firmware für den Spektrumanalysator TinySA Ultra geschrieben, angeregt von der DipStick-Firmware für den NanoVNA. Der Code liegt auf GitHub; für Schäden am Gerät übernimmt der Autor keine Haftung.",
+      "quelle": {
+        "name": "AlpineRadioWaves (AH6UN/OE4JHW)",
+        "url": "https://www.youtube.com/watch?v=FKqylorUzDM",
+        "sprache": "de"
+      },
+      "veroeffentlicht": "2026-12-13",
+      "wichtigkeit": 3,
+      "region": "INT",
+      "tags": [
+        "TinySA",
+        "Firmware",
+        "Spektrumanalysator"
+      ],
+      "termin": null,
+      "video": {
+        "kanal": "AlpineRadioWaves (AH6UN/OE4JHW)",
+        "video_id": "FKqylorUzDM",
+        "dauer": null,
+        "nur_beschreibung": true
+      }
+    },
+    {
+      "id": "2026-W50-026",
+      "typ": "video",
+      "rubrik": "technik",
+      "titel": "NanoVNA-Firmware DipStick im Video vorgestellt",
+      "zusammenfassung": "Laut Videobeschreibung zeigt das Video die von @DudeTested entwickelte DipStick-Firmware für NanoVNA-Geräte. Der Code ist auf GitHub veröffentlicht.",
+      "quelle": {
+        "name": "Ham Radio Crash Course",
+        "url": "https://www.youtube.com/watch?v=dHtLe1NPN2U",
+        "sprache": "en"
+      },
+      "veroeffentlicht": "2026-12-13",
+      "wichtigkeit": 3,
+      "region": "INT",
+      "tags": [
+        "NanoVNA",
+        "Firmware",
+        "DipStick"
+      ],
+      "termin": null,
+      "video": {
+        "kanal": "Ham Radio Crash Course",
+        "video_id": "dHtLe1NPN2U",
+        "dauer": null,
+        "nur_beschreibung": true
+      }
+    },
+    {
+      "id": "2026-W50-027",
+      "typ": "video",
+      "rubrik": "technik",
+      "titel": "APRSconnect: APRS-App mit Bulletins und Gruppennachrichten",
+      "zusammenfassung": "Laut Videobeschreibung bietet die App APRSconnect APRS-Bulletins und Gruppennachrichten, die APRSdroid nicht kennt. Sie läuft auf iOS, Android, Mac, Windows, Linux und Raspberry Pi. Der Autor beschreibt sie nach ersten Eindrücken als sehr gelungen.",
+      "quelle": {
+        "name": "KM4ACK",
+        "url": "https://www.youtube.com/watch?v=Vg2pwYIiclQ",
+        "sprache": "en"
+      },
+      "veroeffentlicht": "2026-12-08",
+      "wichtigkeit": 3,
+      "region": "INT",
+      "tags": [
+        "APRS",
+        "App",
+        "Notfunk"
+      ],
+      "termin": null,
+      "video": {
+        "kanal": "KM4ACK",
+        "video_id": "Vg2pwYIiclQ",
+        "dauer": null,
+        "nur_beschreibung": true
+      }
+    }
+  ]
+}
